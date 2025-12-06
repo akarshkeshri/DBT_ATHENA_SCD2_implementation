@@ -1,0 +1,1277 @@
+[0m17:54:34.098229 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A8F8F11010>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A8F6C1DA90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A8F995BB10>]}
+
+
+============================== 17:54:34.108126 | 0429be58-582f-4869-9d4b-182f67a07c4b ==============================
+[0m17:54:34.108126 [info ] [MainThread]: Running with dbt=1.11.0-b3
+[0m17:54:34.109515 [debug] [MainThread]: running dbt with arguments {'partial_parse': 'True', 'static_parser': 'True', 'send_anonymous_usage_stats': 'True', 'use_colors': 'True', 'cache_selected_only': 'False', 'target_path': 'None', 'version_check': 'True', 'invocation_command': 'dbt init', 'log_format': 'default', 'warn_error': 'None', 'introspect': 'True', 'debug': 'False', 'log_cache_events': 'False', 'fail_fast': 'False', 'no_print': 'None', 'use_experimental_parser': 'False', 'empty': 'None', 'quiet': 'False', 'printer_width': '80', 'indirect_selection': 'eager', 'log_path': 'logs', 'profiles_dir': 'C:\\Users\\AKARSH\\.dbt', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'write_json': 'True'}
+[0m17:54:48.441148 [debug] [MainThread]: Starter project path: C:\Users\AKARSH\AppData\Local\Programs\Python\Python313\Lib\site-packages\dbt\include\starter_project
+[0m17:54:48.486547 [info ] [MainThread]: 
+Your new dbt project "dbtathena" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m17:54:48.487592 [info ] [MainThread]: Setting up your profile.
+[0m18:14:12.021458 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001679FA91010>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001679D7C9A90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000167A04DBB10>]}
+
+
+============================== 18:14:12.029506 | 51a44c05-cbea-4176-b18a-4c3a257fa792 ==============================
+[0m18:14:12.029506 [info ] [MainThread]: Running with dbt=1.11.0-b3
+[0m18:14:12.031296 [debug] [MainThread]: running dbt with arguments {'partial_parse': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'send_anonymous_usage_stats': 'True', 'version_check': 'True', 'cache_selected_only': 'False', 'target_path': 'None', 'warn_error': 'None', 'invocation_command': 'dbt init', 'log_format': 'default', 'use_colors': 'True', 'introspect': 'True', 'debug': 'False', 'printer_width': '80', 'fail_fast': 'False', 'no_print': 'None', 'use_experimental_parser': 'False', 'quiet': 'False', 'empty': 'None', 'log_cache_events': 'False', 'indirect_selection': 'eager', 'log_path': 'logs', 'write_json': 'True', 'static_parser': 'True', 'profiles_dir': 'C:\\Users\\AKARSH\\.dbt'}
+[0m18:14:20.593718 [info ] [MainThread]: A project called dbtathena already exists here.
+[0m18:14:20.596457 [debug] [MainThread]: Command `dbt init` succeeded at 18:14:20.596152 after 8.81 seconds
+[0m18:14:20.597287 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000167A0BF2EA0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000167A1C41FD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000167A0A71370>]}
+[0m18:14:20.598185 [debug] [MainThread]: Flushing usage events
+[0m18:14:22.230451 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m18:14:39.578208 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000260189B1010>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000260166E9A90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000260193FFB10>]}
+
+
+============================== 18:14:39.583954 | 7c93f22b-0df5-4887-aa52-e4169b2481f9 ==============================
+[0m18:14:39.583954 [info ] [MainThread]: Running with dbt=1.11.0-b3
+[0m18:14:39.584813 [debug] [MainThread]: running dbt with arguments {'partial_parse': 'True', 'write_json': 'True', 'send_anonymous_usage_stats': 'True', 'version_check': 'True', 'cache_selected_only': 'False', 'target_path': 'None', 'use_colors': 'True', 'invocation_command': 'dbt init', 'log_format': 'default', 'warn_error': 'None', 'introspect': 'True', 'debug': 'False', 'printer_width': '80', 'fail_fast': 'False', 'no_print': 'None', 'use_experimental_parser': 'False', 'empty': 'None', 'quiet': 'False', 'log_cache_events': 'False', 'indirect_selection': 'eager', 'log_path': 'logs', 'profiles_dir': 'C:\\Users\\AKARSH\\.dbt', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'static_parser': 'True'}
+[0m18:14:46.678094 [debug] [MainThread]: Starter project path: C:\Users\AKARSH\AppData\Local\Programs\Python\Python313\Lib\site-packages\dbt\include\starter_project
+[0m18:14:46.732519 [info ] [MainThread]: 
+Your new dbt project "dbtathenadev" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m18:14:46.733819 [info ] [MainThread]: Setting up your profile.
+[0m20:36:25.488321 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001735EFDFA90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000173636987D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001736369AF90>]}
+
+
+============================== 20:36:25.499783 | 74c0f698-e6e2-42d5-840b-f698087cc55e ==============================
+[0m20:36:25.499783 [info ] [MainThread]: Running with dbt=1.10.15
+[0m20:36:25.503695 [debug] [MainThread]: running dbt with arguments {'profiles_dir': 'C:\\Users\\AKARSH\\.dbt', 'log_format': 'default', 'target_path': 'None', 'cache_selected_only': 'False', 'invocation_command': 'dbt init dbtathenadev', 'warn_error': 'None', 'static_parser': 'True', 'partial_parse': 'True', 'indirect_selection': 'eager', 'send_anonymous_usage_stats': 'True', 'log_path': 'logs', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'fail_fast': 'False', 'use_experimental_parser': 'False', 'version_check': 'True', 'quiet': 'False', 'introspect': 'True', 'empty': 'None', 'log_cache_events': 'False', 'debug': 'False', 'no_print': 'None', 'use_colors': 'True', 'printer_width': '80', 'write_json': 'True'}
+[0m20:36:25.535707 [debug] [MainThread]: Starter project path: C:\Users\AKARSH\Downloads\dbt_athen_iceberg\venv\Lib\site-packages\dbt\include\starter_project
+[0m20:36:25.626031 [info ] [MainThread]: 
+Your new dbt project "dbtathenadev" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m20:36:25.626031 [info ] [MainThread]: Setting up your profile.
+[0m23:21:04.997601 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000016C5C621010>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000016C5A385A90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000016C5D06BB10>]}
+
+
+============================== 23:21:05.008793 | b1d7a002-9e78-496c-9a3c-a937c701598e ==============================
+[0m23:21:05.008793 [info ] [MainThread]: Running with dbt=1.11.0-b3
+[0m23:21:05.010130 [debug] [MainThread]: running dbt with arguments {'partial_parse': 'True', 'write_json': 'True', 'send_anonymous_usage_stats': 'True', 'version_check': 'True', 'cache_selected_only': 'False', 'target_path': 'None', 'use_colors': 'True', 'invocation_command': 'dbt init dbtathenadev', 'log_format': 'default', 'warn_error': 'None', 'introspect': 'True', 'debug': 'False', 'log_cache_events': 'False', 'fail_fast': 'False', 'no_print': 'None', 'use_experimental_parser': 'False', 'empty': 'None', 'printer_width': '80', 'quiet': 'False', 'log_path': 'logs', 'indirect_selection': 'eager', 'profiles_dir': 'C:\\Users\\AKARSH\\.dbt', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'static_parser': 'True'}
+[0m23:21:05.060737 [debug] [MainThread]: Starter project path: C:\Users\AKARSH\AppData\Local\Programs\Python\Python313\Lib\site-packages\dbt\include\starter_project
+[0m23:21:05.082374 [info ] [MainThread]: 
+Your new dbt project "dbtathenadev" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m23:21:05.083273 [info ] [MainThread]: Setting up your profile.
+[0m23:24:45.806633 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000027D59289A90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000027D59244990>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000027D59244950>]}
+
+
+============================== 23:24:45.814446 | 55c681f1-4f8b-47cd-a5be-2104b7d31191 ==============================
+[0m23:24:45.814446 [info ] [MainThread]: Running with dbt=1.10.15
+[0m23:24:45.815164 [debug] [MainThread]: running dbt with arguments {'invocation_command': 'dbt init dbtathenadev', 'target_path': 'None', 'log_format': 'default', 'profiles_dir': 'C:\\Users\\AKARSH\\.dbt', 'printer_width': '80', 'warn_error': 'None', 'static_parser': 'True', 'partial_parse': 'True', 'indirect_selection': 'eager', 'send_anonymous_usage_stats': 'True', 'fail_fast': 'False', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'log_path': 'logs', 'use_experimental_parser': 'False', 'version_check': 'True', 'quiet': 'False', 'introspect': 'True', 'empty': 'None', 'log_cache_events': 'False', 'debug': 'False', 'no_print': 'None', 'use_colors': 'True', 'cache_selected_only': 'False', 'write_json': 'True'}
+[0m23:24:45.856633 [debug] [MainThread]: Starter project path: C:\Users\AKARSH\Downloads\dbt_athen_iceberg\venv\Lib\site-packages\dbt\include\starter_project
+[0m23:24:45.885032 [info ] [MainThread]: 
+Your new dbt project "dbtathenadev" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m23:24:45.885032 [info ] [MainThread]: Setting up your profile.
+[0m23:28:19.288095 [info ] [MainThread]: Profile dbtathenadev written to C:\Users\AKARSH\.dbt\profiles.yml using target's profile_template.yml and your supplied values. Run 'dbt debug' to validate the connection.
+[0m23:28:19.290377 [debug] [MainThread]: Command `dbt init` succeeded at 23:28:19.290377 after 213.57 seconds
+[0m23:28:19.290377 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000027D52815390>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000027D5B358BD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000027D5836B210>]}
+[0m23:28:19.290377 [debug] [MainThread]: Flushing usage events
+[0m23:28:20.318941 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m23:36:37.928922 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001851B594650>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001851B56CA50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001851B5C3F50>]}
+
+
+============================== 23:36:37.928922 | 226eb06d-167d-4948-b03a-2f1823ea0ad8 ==============================
+[0m23:36:37.928922 [info ] [MainThread]: Running with dbt=1.10.15
+[0m23:36:37.928922 [debug] [MainThread]: running dbt with arguments {'log_format': 'default', 'target_path': 'None', 'printer_width': '80', 'no_print': 'None', 'use_colors': 'True', 'warn_error': 'None', 'log_path': 'logs', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'indirect_selection': 'eager', 'version_check': 'True', 'use_experimental_parser': 'False', 'quiet': 'False', 'introspect': 'True', 'empty': 'None', 'log_cache_events': 'False', 'debug': 'False', 'profiles_dir': 'C:\\Users\\AKARSH\\.dbt', 'invocation_command': 'dbt debug', 'cache_selected_only': 'False', 'write_json': 'True'}
+[0m23:36:37.946260 [info ] [MainThread]: dbt version: 1.10.15
+[0m23:36:37.961184 [info ] [MainThread]: python version: 3.11.3
+[0m23:36:37.962523 [info ] [MainThread]: python path: C:\Users\AKARSH\Downloads\dbt_athen_iceberg\venv\Scripts\python.exe
+[0m23:36:37.963691 [info ] [MainThread]: os info: Windows-10-10.0.26100-SP0
+[0m23:36:38.494862 [info ] [MainThread]: Using profiles dir at C:\Users\AKARSH\.dbt
+[0m23:36:38.495867 [info ] [MainThread]: Using profiles.yml file at C:\Users\AKARSH\.dbt\profiles.yml
+[0m23:36:38.497314 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\AKARSH\Downloads\dbt_athen_iceberg\dbt_project.yml
+[0m23:36:38.498500 [info ] [MainThread]: adapter type: athena
+[0m23:36:38.499548 [info ] [MainThread]: adapter version: 1.9.5
+[0m23:36:38.500552 [info ] [MainThread]: Configuration:
+[0m23:36:38.500552 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m23:36:38.502657 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m23:36:38.503662 [info ] [MainThread]: Required dependencies:
+[0m23:36:38.503662 [debug] [MainThread]: Executing "git --help"
+[0m23:36:38.564866 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--bare]\n           [--git-dir=<path>] [--work-tree=<path>] [--namespace=<name>]\n           [--super-prefix=<path>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone     Clone a repository into a new directory\n   init      Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add       Add file contents to the index\n   mv        Move or rename a file, a directory, or a symlink\n   restore   Restore working tree files\n   rm        Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect    Use binary search to find the commit that introduced a bug\n   diff      Show changes between commits, commit and working tree, etc\n   grep      Print lines matching a pattern\n   log       Show commit logs\n   show      Show various types of objects\n   status    Show the working tree status\n\ngrow, mark and tweak your common history\n   branch    List, create, or delete branches\n   commit    Record changes to the repository\n   merge     Join two or more development histories together\n   rebase    Reapply commits on top of another base tip\n   reset     Reset current HEAD to the specified state\n   switch    Switch branches\n   tag       Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch     Download objects and refs from another repository\n   pull      Fetch from and integrate with another repository or a local branch\n   push      Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m23:36:38.564866 [debug] [MainThread]: STDERR: "b''"
+[0m23:36:38.565869 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m23:36:38.566937 [info ] [MainThread]: Connection:
+[0m23:36:38.566937 [info ] [MainThread]:   s3_staging_dir: s3://dbtathenabucket/athenaoutput/
+[0m23:36:38.568311 [info ] [MainThread]:   work_group: None
+[0m23:36:38.569313 [info ] [MainThread]:   skip_workgroup_check: False
+[0m23:36:38.569313 [info ] [MainThread]:   region_name: mumbai
+[0m23:36:38.570644 [info ] [MainThread]:   database: dbtathenaordertable
+[0m23:36:38.570644 [info ] [MainThread]:   schema: dbtathenaordertable
+[0m23:36:38.571964 [info ] [MainThread]:   poll_interval: 1.0
+[0m23:36:38.572995 [info ] [MainThread]:   aws_profile_name: None
+[0m23:36:38.574079 [info ] [MainThread]:   aws_access_key_id: None
+[0m23:36:38.575314 [info ] [MainThread]:   endpoint_url: None
+[0m23:36:38.576439 [info ] [MainThread]:   s3_data_dir: s3://dbtathenabucket/athenaoutput/
+[0m23:36:38.578220 [info ] [MainThread]:   s3_data_naming: schema_table_unique
+[0m23:36:38.580246 [info ] [MainThread]:   s3_tmp_table_dir: None
+[0m23:36:38.581242 [info ] [MainThread]:   debug_query_state: False
+[0m23:36:38.582238 [info ] [MainThread]:   seed_s3_upload_args: None
+[0m23:36:38.583237 [info ] [MainThread]:   lf_tags_database: None
+[0m23:36:38.583237 [info ] [MainThread]:   spark_work_group: None
+[0m23:36:38.583237 [info ] [MainThread]: Registered adapter: athena=1.9.5
+[0m23:36:38.966572 [debug] [MainThread]: Acquiring new athena connection 'debug'
+[0m23:36:38.966572 [debug] [MainThread]: Using athena connection "debug"
+[0m23:36:38.966572 [debug] [MainThread]: On debug: select 1 as id
+[0m23:36:38.966572 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m23:40:21.651616 [debug] [MainThread]: dbt.adapters.athena.constants adapter: Error running SQL: select 1 as id
+[0m23:40:21.651616 [debug] [MainThread]: On debug: Close
+[0m23:40:21.651616 [info ] [MainThread]:   Connection test: [[31mERROR[0m]
+
+[0m23:40:21.651616 [info ] [MainThread]: [31m2 checks failed:[0m
+[0m23:40:21.651616 [info ] [MainThread]: Project loading failed for the following reason:
+ project path <C:\Users\AKARSH\Downloads\dbt_athen_iceberg\dbt_project.yml> not found
+
+[0m23:40:21.651616 [info ] [MainThread]: dbt was unable to connect to the specified database.
+The database returned the following error:
+
+  >Runtime Error
+  Could not connect to the endpoint URL: "https://athena.mumbai.amazonaws.com/"
+
+Check your database credentials and try again. For more information, visit:
+https://docs.getdbt.com/docs/configure-your-profile
+
+
+[0m23:40:21.651616 [debug] [MainThread]: Command `dbt debug` failed at 23:40:21.651616 after 223.84 seconds
+[0m23:40:21.660157 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m23:40:21.661293 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001851B216790>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001851B55A890>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000185148AA610>]}
+[0m23:40:21.662379 [debug] [MainThread]: Flushing usage events
+[0m23:40:22.584267 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m23:45:25.014249 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021E8AABBBD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021E8AAF4A90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021E8AABAE10>]}
+
+
+============================== 23:45:25.014249 | c3db5bfa-c756-4186-80cd-cf346ef356cf ==============================
+[0m23:45:25.014249 [info ] [MainThread]: Running with dbt=1.10.15
+[0m23:45:25.014249 [debug] [MainThread]: running dbt with arguments {'log_format': 'default', 'no_print': 'None', 'use_colors': 'True', 'cache_selected_only': 'False', 'target_path': 'None', 'warn_error': 'None', 'static_parser': 'True', 'partial_parse': 'True', 'log_path': 'logs', 'send_anonymous_usage_stats': 'True', 'indirect_selection': 'eager', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'fail_fast': 'False', 'use_experimental_parser': 'False', 'version_check': 'True', 'quiet': 'False', 'introspect': 'True', 'empty': 'None', 'log_cache_events': 'False', 'debug': 'False', 'profiles_dir': 'C:\\Users\\AKARSH\\.dbt', 'invocation_command': 'dbt debug', 'printer_width': '80', 'write_json': 'True'}
+[0m23:45:25.047851 [info ] [MainThread]: dbt version: 1.10.15
+[0m23:45:25.047851 [info ] [MainThread]: python version: 3.11.3
+[0m23:45:25.049189 [info ] [MainThread]: python path: C:\Users\AKARSH\Downloads\dbt_athen_iceberg\venv\Scripts\python.exe
+[0m23:45:25.050109 [info ] [MainThread]: os info: Windows-10-10.0.26100-SP0
+[0m23:45:25.558800 [info ] [MainThread]: Using profiles dir at C:\Users\AKARSH\.dbt
+[0m23:45:25.558800 [info ] [MainThread]: Using profiles.yml file at C:\Users\AKARSH\.dbt\profiles.yml
+[0m23:45:25.567865 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\AKARSH\Downloads\dbt_athen_iceberg\dbt_project.yml
+[0m23:45:25.567865 [info ] [MainThread]: adapter type: athena
+[0m23:45:25.567865 [info ] [MainThread]: adapter version: 1.9.5
+[0m23:45:25.567865 [info ] [MainThread]: Configuration:
+[0m23:45:25.572486 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m23:45:25.573399 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m23:45:25.573399 [info ] [MainThread]: Required dependencies:
+[0m23:45:25.573399 [debug] [MainThread]: Executing "git --help"
+[0m23:45:25.611105 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--bare]\n           [--git-dir=<path>] [--work-tree=<path>] [--namespace=<name>]\n           [--super-prefix=<path>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone     Clone a repository into a new directory\n   init      Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add       Add file contents to the index\n   mv        Move or rename a file, a directory, or a symlink\n   restore   Restore working tree files\n   rm        Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect    Use binary search to find the commit that introduced a bug\n   diff      Show changes between commits, commit and working tree, etc\n   grep      Print lines matching a pattern\n   log       Show commit logs\n   show      Show various types of objects\n   status    Show the working tree status\n\ngrow, mark and tweak your common history\n   branch    List, create, or delete branches\n   commit    Record changes to the repository\n   merge     Join two or more development histories together\n   rebase    Reapply commits on top of another base tip\n   reset     Reset current HEAD to the specified state\n   switch    Switch branches\n   tag       Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch     Download objects and refs from another repository\n   pull      Fetch from and integrate with another repository or a local branch\n   push      Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m23:45:25.625416 [debug] [MainThread]: STDERR: "b''"
+[0m23:45:25.625416 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m23:45:25.626691 [info ] [MainThread]: Connection:
+[0m23:45:25.627708 [info ] [MainThread]:   s3_staging_dir: s3://dbtathenabucket/athenaoutput/
+[0m23:45:25.627708 [info ] [MainThread]:   work_group: None
+[0m23:45:25.628866 [info ] [MainThread]:   skip_workgroup_check: False
+[0m23:45:25.629913 [info ] [MainThread]:   region_name: ap-south-1
+[0m23:45:25.629913 [info ] [MainThread]:   database: dbtathenaordertable
+[0m23:45:25.631197 [info ] [MainThread]:   schema: dbtathenaordertable
+[0m23:45:25.631197 [info ] [MainThread]:   poll_interval: 1.0
+[0m23:45:25.632534 [info ] [MainThread]:   aws_profile_name: None
+[0m23:45:25.633609 [info ] [MainThread]:   aws_access_key_id: None
+[0m23:45:25.633609 [info ] [MainThread]:   endpoint_url: None
+[0m23:45:25.633609 [info ] [MainThread]:   s3_data_dir: s3://dbtathenabucket/athenaoutput/
+[0m23:45:25.633609 [info ] [MainThread]:   s3_data_naming: schema_table_unique
+[0m23:45:25.633609 [info ] [MainThread]:   s3_tmp_table_dir: None
+[0m23:45:25.633609 [info ] [MainThread]:   debug_query_state: False
+[0m23:45:25.633609 [info ] [MainThread]:   seed_s3_upload_args: None
+[0m23:45:25.633609 [info ] [MainThread]:   lf_tags_database: None
+[0m23:45:25.633609 [info ] [MainThread]:   spark_work_group: None
+[0m23:45:25.633609 [info ] [MainThread]: Registered adapter: athena=1.9.5
+[0m23:45:26.000882 [debug] [MainThread]: Acquiring new athena connection 'debug'
+[0m23:45:26.000882 [debug] [MainThread]: Using athena connection "debug"
+[0m23:45:26.000882 [debug] [MainThread]: On debug: select 1 as id
+[0m23:45:26.014209 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m23:47:04.236824 [debug] [MainThread]: dbt.adapters.athena.constants adapter: Error running SQL: select 1 as id
+[0m23:47:04.238918 [debug] [MainThread]: On debug: Close
+[0m23:47:04.239924 [info ] [MainThread]:   Connection test: [[31mERROR[0m]
+
+[0m23:47:04.240977 [info ] [MainThread]: [31m2 checks failed:[0m
+[0m23:47:04.240977 [info ] [MainThread]: Project loading failed for the following reason:
+ project path <C:\Users\AKARSH\Downloads\dbt_athen_iceberg\dbt_project.yml> not found
+
+[0m23:47:04.242514 [info ] [MainThread]: dbt was unable to connect to the specified database.
+The database returned the following error:
+
+  >Runtime Error
+  An error occurred (AccessDeniedException) when calling the StartQueryExecution operation: You are not authorized to perform: athena:StartQueryExecution on the resource. After your AWS administrator or you have updated your permissions, please try again.
+
+Check your database credentials and try again. For more information, visit:
+https://docs.getdbt.com/docs/configure-your-profile
+
+
+[0m23:47:04.245599 [debug] [MainThread]: Command `dbt debug` failed at 23:47:04.244527 after 99.32 seconds
+[0m23:47:04.245599 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m23:47:04.246604 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021E8AB3B050>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021E83DFA6D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021E83DFA5D0>]}
+[0m23:47:04.247941 [debug] [MainThread]: Flushing usage events
+[0m23:47:05.168931 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m23:58:44.578541 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000025FB9A99E90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000025FB9AFBB90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000025FB9A9A6D0>]}
+
+
+============================== 23:58:44.583877 | 91fa6612-5f31-404d-98bd-17123cfeba92 ==============================
+[0m23:58:44.583877 [info ] [MainThread]: Running with dbt=1.10.15
+[0m23:58:44.584435 [debug] [MainThread]: running dbt with arguments {'use_colors': 'True', 'no_print': 'None', 'profiles_dir': 'C:\\Users\\AKARSH\\.dbt', 'write_json': 'True', 'printer_width': '80', 'warn_error': 'None', 'log_path': 'logs', 'fail_fast': 'False', 'indirect_selection': 'eager', 'send_anonymous_usage_stats': 'True', 'partial_parse': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'static_parser': 'True', 'use_experimental_parser': 'False', 'version_check': 'True', 'introspect': 'True', 'quiet': 'False', 'empty': 'None', 'log_cache_events': 'False', 'debug': 'False', 'log_format': 'default', 'invocation_command': 'dbt debug', 'cache_selected_only': 'False', 'target_path': 'None'}
+[0m23:58:44.613634 [info ] [MainThread]: dbt version: 1.10.15
+[0m23:58:44.615067 [info ] [MainThread]: python version: 3.11.3
+[0m23:58:44.615976 [info ] [MainThread]: python path: C:\Users\AKARSH\Downloads\dbt_athen_iceberg\venv\Scripts\python.exe
+[0m23:58:44.615976 [info ] [MainThread]: os info: Windows-10-10.0.26100-SP0
+[0m23:58:45.156628 [info ] [MainThread]: Using profiles dir at C:\Users\AKARSH\.dbt
+[0m23:58:45.156628 [info ] [MainThread]: Using profiles.yml file at C:\Users\AKARSH\.dbt\profiles.yml
+[0m23:58:45.171840 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\AKARSH\Downloads\dbt_athen_iceberg\dbt_project.yml
+[0m23:58:45.173931 [info ] [MainThread]: adapter type: athena
+[0m23:58:45.174562 [info ] [MainThread]: adapter version: 1.9.5
+[0m23:58:45.174562 [info ] [MainThread]: Configuration:
+[0m23:58:45.176514 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m23:58:45.177304 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m23:58:45.177304 [info ] [MainThread]: Required dependencies:
+[0m23:58:45.177304 [debug] [MainThread]: Executing "git --help"
+[0m23:58:45.238633 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--bare]\n           [--git-dir=<path>] [--work-tree=<path>] [--namespace=<name>]\n           [--super-prefix=<path>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone     Clone a repository into a new directory\n   init      Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add       Add file contents to the index\n   mv        Move or rename a file, a directory, or a symlink\n   restore   Restore working tree files\n   rm        Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect    Use binary search to find the commit that introduced a bug\n   diff      Show changes between commits, commit and working tree, etc\n   grep      Print lines matching a pattern\n   log       Show commit logs\n   show      Show various types of objects\n   status    Show the working tree status\n\ngrow, mark and tweak your common history\n   branch    List, create, or delete branches\n   commit    Record changes to the repository\n   merge     Join two or more development histories together\n   rebase    Reapply commits on top of another base tip\n   reset     Reset current HEAD to the specified state\n   switch    Switch branches\n   tag       Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch     Download objects and refs from another repository\n   pull      Fetch from and integrate with another repository or a local branch\n   push      Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m23:58:45.238633 [debug] [MainThread]: STDERR: "b''"
+[0m23:58:45.238633 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m23:58:45.238633 [info ] [MainThread]: Connection:
+[0m23:58:45.238633 [info ] [MainThread]:   s3_staging_dir: s3://dbtathenabucket/athenaoutput/
+[0m23:58:45.243524 [info ] [MainThread]:   work_group: None
+[0m23:58:45.244364 [info ] [MainThread]:   skip_workgroup_check: False
+[0m23:58:45.244364 [info ] [MainThread]:   region_name: ap-south-1
+[0m23:58:45.244364 [info ] [MainThread]:   database: dbtathenaordertable
+[0m23:58:45.244364 [info ] [MainThread]:   schema: dbtathenaordertable
+[0m23:58:45.244364 [info ] [MainThread]:   poll_interval: 1.0
+[0m23:58:45.244364 [info ] [MainThread]:   aws_profile_name: None
+[0m23:58:45.244364 [info ] [MainThread]:   aws_access_key_id: AKIAQK6PQ43XDRXSZRL2
+[0m23:58:45.244364 [info ] [MainThread]:   endpoint_url: None
+[0m23:58:45.244364 [info ] [MainThread]:   s3_data_dir: s3://dbtathenabucket/athenaoutput/
+[0m23:58:45.244364 [info ] [MainThread]:   s3_data_naming: schema_table_unique
+[0m23:58:45.244364 [info ] [MainThread]:   s3_tmp_table_dir: None
+[0m23:58:45.244364 [info ] [MainThread]:   debug_query_state: False
+[0m23:58:45.244364 [info ] [MainThread]:   seed_s3_upload_args: None
+[0m23:58:45.254301 [info ] [MainThread]:   lf_tags_database: None
+[0m23:58:45.255330 [info ] [MainThread]:   spark_work_group: None
+[0m23:58:45.256440 [info ] [MainThread]: Registered adapter: athena=1.9.5
+[0m23:58:45.629524 [debug] [MainThread]: Acquiring new athena connection 'debug'
+[0m23:58:45.629524 [debug] [MainThread]: Using athena connection "debug"
+[0m23:58:45.629524 [debug] [MainThread]: On debug: select 1 as id
+[0m23:58:45.629524 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m23:59:59.279361 [debug] [MainThread]: dbt.adapters.athena.constants adapter: Error running SQL: select 1 as id
+[0m23:59:59.281693 [debug] [MainThread]: On debug: Close
+[0m23:59:59.281693 [info ] [MainThread]:   Connection test: [[31mERROR[0m]
+
+[0m23:59:59.281693 [info ] [MainThread]: [31m2 checks failed:[0m
+[0m23:59:59.281693 [info ] [MainThread]: Project loading failed for the following reason:
+ project path <C:\Users\AKARSH\Downloads\dbt_athen_iceberg\dbt_project.yml> not found
+
+[0m23:59:59.281693 [info ] [MainThread]: dbt was unable to connect to the specified database.
+The database returned the following error:
+
+  >Runtime Error
+  An error occurred (InvalidRequestException) when calling the StartQueryExecution operation: Unable to verify/create output bucket dbtathenabucket
+
+Check your database credentials and try again. For more information, visit:
+https://docs.getdbt.com/docs/configure-your-profile
+
+
+[0m23:59:59.296831 [debug] [MainThread]: Command `dbt debug` failed at 23:59:59.296831 after 74.82 seconds
+[0m23:59:59.296831 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m23:59:59.296831 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000025FB9B03B10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000025FB9B01D90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000025FB9A99810>]}
+[0m23:59:59.296831 [debug] [MainThread]: Flushing usage events
+[0m00:00:00.209406 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m00:03:26.327556 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F65B328890>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F65B2FCFD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F65B350AD0>]}
+
+
+============================== 00:03:26.335115 | 21bebfdc-6766-4571-bcdc-9c2bdbdb9787 ==============================
+[0m00:03:26.335115 [info ] [MainThread]: Running with dbt=1.10.15
+[0m00:03:26.335685 [debug] [MainThread]: running dbt with arguments {'write_json': 'True', 'log_format': 'default', 'printer_width': '80', 'invocation_command': 'dbt debug', 'no_print': 'None', 'warn_error': 'None', 'indirect_selection': 'eager', 'fail_fast': 'False', 'static_parser': 'True', 'send_anonymous_usage_stats': 'True', 'log_path': 'logs', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'partial_parse': 'True', 'version_check': 'True', 'use_experimental_parser': 'False', 'introspect': 'True', 'quiet': 'False', 'empty': 'None', 'log_cache_events': 'False', 'debug': 'False', 'profiles_dir': 'C:\\Users\\AKARSH\\.dbt', 'use_colors': 'True', 'cache_selected_only': 'False', 'target_path': 'None'}
+[0m00:03:26.371840 [info ] [MainThread]: dbt version: 1.10.15
+[0m00:03:26.373264 [info ] [MainThread]: python version: 3.11.3
+[0m00:03:26.374196 [info ] [MainThread]: python path: C:\Users\AKARSH\Downloads\dbt_athen_iceberg\venv\Scripts\python.exe
+[0m00:03:26.374735 [info ] [MainThread]: os info: Windows-10-10.0.26100-SP0
+[0m00:03:27.009265 [info ] [MainThread]: Using profiles dir at C:\Users\AKARSH\.dbt
+[0m00:03:27.010494 [info ] [MainThread]: Using profiles.yml file at C:\Users\AKARSH\.dbt\profiles.yml
+[0m00:03:27.010494 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\AKARSH\Downloads\dbt_athen_iceberg\dbt_project.yml
+[0m00:03:27.010494 [info ] [MainThread]: adapter type: athena
+[0m00:03:27.014287 [info ] [MainThread]: adapter version: 1.9.5
+[0m00:03:27.015300 [info ] [MainThread]: Configuration:
+[0m00:03:27.016351 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m00:03:27.016351 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m00:03:27.018888 [info ] [MainThread]: Required dependencies:
+[0m00:03:27.019700 [debug] [MainThread]: Executing "git --help"
+[0m00:03:27.094232 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--bare]\n           [--git-dir=<path>] [--work-tree=<path>] [--namespace=<name>]\n           [--super-prefix=<path>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone     Clone a repository into a new directory\n   init      Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add       Add file contents to the index\n   mv        Move or rename a file, a directory, or a symlink\n   restore   Restore working tree files\n   rm        Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect    Use binary search to find the commit that introduced a bug\n   diff      Show changes between commits, commit and working tree, etc\n   grep      Print lines matching a pattern\n   log       Show commit logs\n   show      Show various types of objects\n   status    Show the working tree status\n\ngrow, mark and tweak your common history\n   branch    List, create, or delete branches\n   commit    Record changes to the repository\n   merge     Join two or more development histories together\n   rebase    Reapply commits on top of another base tip\n   reset     Reset current HEAD to the specified state\n   switch    Switch branches\n   tag       Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch     Download objects and refs from another repository\n   pull      Fetch from and integrate with another repository or a local branch\n   push      Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m00:03:27.095973 [debug] [MainThread]: STDERR: "b''"
+[0m00:03:27.096559 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m00:03:27.097581 [info ] [MainThread]: Connection:
+[0m00:03:27.097581 [info ] [MainThread]:   s3_staging_dir: s3://dbtathenabucket/
+[0m00:03:27.098658 [info ] [MainThread]:   work_group: None
+[0m00:03:27.099676 [info ] [MainThread]:   skip_workgroup_check: False
+[0m00:03:27.100727 [info ] [MainThread]:   region_name: ap-south-1
+[0m00:03:27.100727 [info ] [MainThread]:   database: dbtathenaordertable
+[0m00:03:27.101730 [info ] [MainThread]:   schema: dbtathenaordertable
+[0m00:03:27.102735 [info ] [MainThread]:   poll_interval: 1.0
+[0m00:03:27.102735 [info ] [MainThread]:   aws_profile_name: None
+[0m00:03:27.104402 [info ] [MainThread]:   aws_access_key_id: AKIAQK6PQ43XDRXSZRL2
+[0m00:03:27.104402 [info ] [MainThread]:   endpoint_url: None
+[0m00:03:27.104402 [info ] [MainThread]:   s3_data_dir: s3://dbtathenabucket/athenaoutput/
+[0m00:03:27.104402 [info ] [MainThread]:   s3_data_naming: schema_table_unique
+[0m00:03:27.104402 [info ] [MainThread]:   s3_tmp_table_dir: None
+[0m00:03:27.104402 [info ] [MainThread]:   debug_query_state: False
+[0m00:03:27.104402 [info ] [MainThread]:   seed_s3_upload_args: None
+[0m00:03:27.104402 [info ] [MainThread]:   lf_tags_database: None
+[0m00:03:27.104402 [info ] [MainThread]:   spark_work_group: None
+[0m00:03:27.104402 [info ] [MainThread]: Registered adapter: athena=1.9.5
+[0m00:03:27.490666 [debug] [MainThread]: Acquiring new athena connection 'debug'
+[0m00:03:27.490666 [debug] [MainThread]: Using athena connection "debug"
+[0m00:03:27.490666 [debug] [MainThread]: On debug: select 1 as id
+[0m00:03:27.490666 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m00:04:38.122993 [debug] [MainThread]: On debug: Close
+[0m00:04:38.131185 [error] [MainThread]: Encountered an error:
+
+[0m00:04:38.138043 [error] [MainThread]: Traceback (most recent call last):
+  File "C:\Users\AKARSH\Downloads\dbt_athen_iceberg\venv\Lib\site-packages\dbt\cli\requires.py", line 178, in wrapper
+    result, success = func(*args, **kwargs)
+                      ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\AKARSH\Downloads\dbt_athen_iceberg\venv\Lib\site-packages\dbt\cli\requires.py", line 128, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\AKARSH\Downloads\dbt_athen_iceberg\venv\Lib\site-packages\dbt\cli\main.py", line 420, in debug
+    results = task.run()
+              ^^^^^^^^^^
+  File "C:\Users\AKARSH\Downloads\dbt_athen_iceberg\venv\Lib\site-packages\dbt\task\debug.py", line 144, in run
+    connection_status = self.test_connection()
+                        ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\AKARSH\Downloads\dbt_athen_iceberg\venv\Lib\site-packages\dbt\task\debug.py", line 465, in test_connection
+    connection_result = self.attempt_connection(self.profile)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\AKARSH\Downloads\dbt_athen_iceberg\venv\Lib\site-packages\dbt\task\debug.py", line 443, in attempt_connection
+    adapter.debug_query()
+  File "C:\Users\AKARSH\Downloads\dbt_athen_iceberg\venv\Lib\site-packages\dbt\adapters\base\impl.py", line 415, in debug_query
+    self.execute("select 1 as id")
+  File "C:\Users\AKARSH\Downloads\dbt_athen_iceberg\venv\Lib\site-packages\dbt_common\record.py", line 538, in record_replay_wrapper
+    return func_to_record(*call_args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\AKARSH\Downloads\dbt_athen_iceberg\venv\Lib\site-packages\dbt\adapters\base\impl.py", line 461, in execute
+    return self.connections.execute(sql=sql, auto_begin=auto_begin, fetch=fetch, limit=limit)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\AKARSH\Downloads\dbt_athen_iceberg\venv\Lib\site-packages\dbt\adapters\sql\connections.py", line 219, in execute
+    _, cursor = self.add_query(sql, auto_begin)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\AKARSH\Downloads\dbt_athen_iceberg\venv\Lib\site-packages\dbt\adapters\sql\connections.py", line 148, in add_query
+    _execute_query_with_retry(
+  File "C:\Users\AKARSH\Downloads\dbt_athen_iceberg\venv\Lib\site-packages\dbt\adapters\sql\connections.py", line 97, in _execute_query_with_retry
+    cursor.execute(sql, bindings)
+  File "C:\Users\AKARSH\Downloads\dbt_athen_iceberg\venv\Lib\site-packages\dbt\adapters\athena\connections.py", line 229, in execute
+    return inner()
+           ^^^^^^^
+  File "C:\Users\AKARSH\Downloads\dbt_athen_iceberg\venv\Lib\site-packages\tenacity\__init__.py", line 338, in wrapped_f
+    return copy(f, *args, **kw)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\AKARSH\Downloads\dbt_athen_iceberg\venv\Lib\site-packages\tenacity\__init__.py", line 487, in __call__
+    self.sleep(do)
+  File "C:\Users\AKARSH\Downloads\dbt_athen_iceberg\venv\Lib\site-packages\tenacity\nap.py", line 31, in sleep
+    time.sleep(seconds)
+KeyboardInterrupt
+
+[0m00:04:38.140587 [debug] [MainThread]: Command `dbt debug` failed at 00:04:38.140587 after 71.92 seconds
+[0m00:04:38.140587 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m00:04:38.140587 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F65B2FCFD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F65DEEE050>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F65B2EA1D0>]}
+[0m00:04:38.140587 [debug] [MainThread]: Flushing usage events
+[0m00:04:39.079030 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m00:04:44.798677 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001E97E5D08D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001E97E5A49D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001E97E5A4A90>]}
+
+
+============================== 00:04:44.805369 | 0ef93629-5730-4973-bd71-6b12bbb2bbc1 ==============================
+[0m00:04:44.805369 [info ] [MainThread]: Running with dbt=1.10.15
+[0m00:04:44.806654 [debug] [MainThread]: running dbt with arguments {'log_format': 'default', 'use_colors': 'True', 'printer_width': '80', 'target_path': 'None', 'no_print': 'None', 'warn_error': 'None', 'indirect_selection': 'eager', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'log_path': 'logs', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'static_parser': 'True', 'version_check': 'True', 'use_experimental_parser': 'False', 'quiet': 'False', 'introspect': 'True', 'empty': 'None', 'log_cache_events': 'False', 'debug': 'False', 'profiles_dir': 'C:\\Users\\AKARSH\\.dbt', 'invocation_command': 'dbt debug', 'cache_selected_only': 'False', 'write_json': 'True'}
+[0m00:04:44.838761 [info ] [MainThread]: dbt version: 1.10.15
+[0m00:04:44.839808 [info ] [MainThread]: python version: 3.11.3
+[0m00:04:44.840894 [info ] [MainThread]: python path: C:\Users\AKARSH\Downloads\dbt_athen_iceberg\venv\Scripts\python.exe
+[0m00:04:44.841997 [info ] [MainThread]: os info: Windows-10-10.0.26100-SP0
+[0m00:04:45.359564 [info ] [MainThread]: Using profiles dir at C:\Users\AKARSH\.dbt
+[0m00:04:45.360089 [info ] [MainThread]: Using profiles.yml file at C:\Users\AKARSH\.dbt\profiles.yml
+[0m00:04:45.361221 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\AKARSH\Downloads\dbt_athen_iceberg\dbt_project.yml
+[0m00:04:45.363103 [info ] [MainThread]: adapter type: athena
+[0m00:04:45.363717 [info ] [MainThread]: adapter version: 1.9.5
+[0m00:04:45.364486 [info ] [MainThread]: Configuration:
+[0m00:04:45.365489 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m00:04:45.366512 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m00:04:45.367847 [info ] [MainThread]: Required dependencies:
+[0m00:04:45.368924 [debug] [MainThread]: Executing "git --help"
+[0m00:04:45.417199 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--bare]\n           [--git-dir=<path>] [--work-tree=<path>] [--namespace=<name>]\n           [--super-prefix=<path>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone     Clone a repository into a new directory\n   init      Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add       Add file contents to the index\n   mv        Move or rename a file, a directory, or a symlink\n   restore   Restore working tree files\n   rm        Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect    Use binary search to find the commit that introduced a bug\n   diff      Show changes between commits, commit and working tree, etc\n   grep      Print lines matching a pattern\n   log       Show commit logs\n   show      Show various types of objects\n   status    Show the working tree status\n\ngrow, mark and tweak your common history\n   branch    List, create, or delete branches\n   commit    Record changes to the repository\n   merge     Join two or more development histories together\n   rebase    Reapply commits on top of another base tip\n   reset     Reset current HEAD to the specified state\n   switch    Switch branches\n   tag       Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch     Download objects and refs from another repository\n   pull      Fetch from and integrate with another repository or a local branch\n   push      Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m00:04:45.417199 [debug] [MainThread]: STDERR: "b''"
+[0m00:04:45.420114 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m00:04:45.420690 [info ] [MainThread]: Connection:
+[0m00:04:45.421539 [info ] [MainThread]:   s3_staging_dir: s3://dbtathenabucket/
+[0m00:04:45.421539 [info ] [MainThread]:   work_group: None
+[0m00:04:45.421539 [info ] [MainThread]:   skip_workgroup_check: False
+[0m00:04:45.421539 [info ] [MainThread]:   region_name: ap-south-1
+[0m00:04:45.421539 [info ] [MainThread]:   database: dbtathenaordertable
+[0m00:04:45.421539 [info ] [MainThread]:   schema: dbtathenaordertable
+[0m00:04:45.421539 [info ] [MainThread]:   poll_interval: 1.0
+[0m00:04:45.421539 [info ] [MainThread]:   aws_profile_name: None
+[0m00:04:45.421539 [info ] [MainThread]:   aws_access_key_id: AKIAQK6PQ43XDRXSZRL2
+[0m00:04:45.421539 [info ] [MainThread]:   endpoint_url: None
+[0m00:04:45.421539 [info ] [MainThread]:   s3_data_dir: s3://dbtathenabucket/athenaoutput/
+[0m00:04:45.421539 [info ] [MainThread]:   s3_data_naming: schema_table_unique
+[0m00:04:45.421539 [info ] [MainThread]:   s3_tmp_table_dir: None
+[0m00:04:45.421539 [info ] [MainThread]:   debug_query_state: False
+[0m00:04:45.431910 [info ] [MainThread]:   seed_s3_upload_args: None
+[0m00:04:45.433878 [info ] [MainThread]:   lf_tags_database: None
+[0m00:04:45.433878 [info ] [MainThread]:   spark_work_group: None
+[0m00:04:45.433878 [info ] [MainThread]: Registered adapter: athena=1.9.5
+[0m00:04:45.812113 [debug] [MainThread]: Acquiring new athena connection 'debug'
+[0m00:04:45.813117 [debug] [MainThread]: Using athena connection "debug"
+[0m00:04:45.813117 [debug] [MainThread]: On debug: select 1 as id
+[0m00:04:45.814129 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m00:07:18.910122 [debug] [MainThread]: dbt.adapters.athena.constants adapter: Error running SQL: select 1 as id
+[0m00:07:18.910122 [debug] [MainThread]: On debug: Close
+[0m00:07:18.910122 [info ] [MainThread]:   Connection test: [[31mERROR[0m]
+
+[0m00:07:18.910122 [info ] [MainThread]: [31m2 checks failed:[0m
+[0m00:07:18.910122 [info ] [MainThread]: Project loading failed for the following reason:
+ project path <C:\Users\AKARSH\Downloads\dbt_athen_iceberg\dbt_project.yml> not found
+
+[0m00:07:18.910122 [info ] [MainThread]: dbt was unable to connect to the specified database.
+The database returned the following error:
+
+  >Runtime Error
+  An error occurred (InvalidRequestException) when calling the StartQueryExecution operation: Unable to verify/create output bucket dbtathenabucket
+
+Check your database credentials and try again. For more information, visit:
+https://docs.getdbt.com/docs/configure-your-profile
+
+
+[0m00:07:18.920982 [debug] [MainThread]: Command `dbt debug` failed at 00:07:18.920982 after 154.22 seconds
+[0m00:07:18.923435 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m00:07:18.924617 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001E977B35410>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001E9011DD990>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001E97E5D07D0>]}
+[0m00:07:18.926156 [debug] [MainThread]: Flushing usage events
+[0m00:07:19.981539 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m00:09:50.966376 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000014B99D0A350>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000014B99D0A090>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000014B99D70250>]}
+
+
+============================== 00:09:50.971661 | bb6b9ab3-0a82-4185-b495-3d06d3ed780f ==============================
+[0m00:09:50.971661 [info ] [MainThread]: Running with dbt=1.10.15
+[0m00:09:50.972189 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'log_format': 'default', 'profiles_dir': 'C:\\Users\\AKARSH\\.dbt', 'write_json': 'True', 'use_colors': 'True', 'warn_error': 'None', 'indirect_selection': 'eager', 'partial_parse': 'True', 'fail_fast': 'False', 'send_anonymous_usage_stats': 'True', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'log_path': 'logs', 'version_check': 'True', 'use_experimental_parser': 'False', 'introspect': 'True', 'quiet': 'False', 'empty': 'None', 'log_cache_events': 'False', 'debug': 'False', 'no_print': 'None', 'invocation_command': 'dbt debug', 'cache_selected_only': 'False', 'target_path': 'None'}
+[0m00:09:51.000779 [info ] [MainThread]: dbt version: 1.10.15
+[0m00:09:51.002504 [info ] [MainThread]: python version: 3.11.3
+[0m00:09:51.003467 [info ] [MainThread]: python path: C:\Users\AKARSH\Downloads\dbt_athen_iceberg\venv\Scripts\python.exe
+[0m00:09:51.003467 [info ] [MainThread]: os info: Windows-10-10.0.26100-SP0
+[0m00:09:51.516365 [info ] [MainThread]: Using profiles dir at C:\Users\AKARSH\.dbt
+[0m00:09:51.520727 [info ] [MainThread]: Using profiles.yml file at C:\Users\AKARSH\.dbt\profiles.yml
+[0m00:09:51.522071 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\AKARSH\Downloads\dbt_athen_iceberg\dbt_project.yml
+[0m00:09:51.523904 [info ] [MainThread]: adapter type: athena
+[0m00:09:51.524516 [info ] [MainThread]: adapter version: 1.9.5
+[0m00:09:51.524516 [info ] [MainThread]: Configuration:
+[0m00:09:51.524516 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m00:09:51.524516 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m00:09:51.524516 [info ] [MainThread]: Required dependencies:
+[0m00:09:51.524516 [debug] [MainThread]: Executing "git --help"
+[0m00:09:51.578136 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--bare]\n           [--git-dir=<path>] [--work-tree=<path>] [--namespace=<name>]\n           [--super-prefix=<path>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone     Clone a repository into a new directory\n   init      Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add       Add file contents to the index\n   mv        Move or rename a file, a directory, or a symlink\n   restore   Restore working tree files\n   rm        Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect    Use binary search to find the commit that introduced a bug\n   diff      Show changes between commits, commit and working tree, etc\n   grep      Print lines matching a pattern\n   log       Show commit logs\n   show      Show various types of objects\n   status    Show the working tree status\n\ngrow, mark and tweak your common history\n   branch    List, create, or delete branches\n   commit    Record changes to the repository\n   merge     Join two or more development histories together\n   rebase    Reapply commits on top of another base tip\n   reset     Reset current HEAD to the specified state\n   switch    Switch branches\n   tag       Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch     Download objects and refs from another repository\n   pull      Fetch from and integrate with another repository or a local branch\n   push      Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m00:09:51.578136 [debug] [MainThread]: STDERR: "b''"
+[0m00:09:51.578136 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m00:09:51.578136 [info ] [MainThread]: Connection:
+[0m00:09:51.578136 [info ] [MainThread]:   s3_staging_dir: s3://dbtathenabucket/
+[0m00:09:51.582831 [info ] [MainThread]:   work_group: None
+[0m00:09:51.583916 [info ] [MainThread]:   skip_workgroup_check: False
+[0m00:09:51.584425 [info ] [MainThread]:   region_name: ap-south-1
+[0m00:09:51.584425 [info ] [MainThread]:   database: AwsDataCatalog
+[0m00:09:51.585933 [info ] [MainThread]:   schema: dbtathenaordertable
+[0m00:09:51.585933 [info ] [MainThread]:   poll_interval: 1.0
+[0m00:09:51.586943 [info ] [MainThread]:   aws_profile_name: None
+[0m00:09:51.588611 [info ] [MainThread]:   aws_access_key_id: AKIAQK6PQ43XDRXSZRL2
+[0m00:09:51.588611 [info ] [MainThread]:   endpoint_url: None
+[0m00:09:51.588611 [info ] [MainThread]:   s3_data_dir: s3://dbtathenabucket/athenaoutput/
+[0m00:09:51.588611 [info ] [MainThread]:   s3_data_naming: schema_table_unique
+[0m00:09:51.588611 [info ] [MainThread]:   s3_tmp_table_dir: None
+[0m00:09:51.588611 [info ] [MainThread]:   debug_query_state: False
+[0m00:09:51.588611 [info ] [MainThread]:   seed_s3_upload_args: None
+[0m00:09:51.588611 [info ] [MainThread]:   lf_tags_database: None
+[0m00:09:51.588611 [info ] [MainThread]:   spark_work_group: None
+[0m00:09:51.588611 [info ] [MainThread]: Registered adapter: athena=1.9.5
+[0m00:09:51.958895 [debug] [MainThread]: Acquiring new athena connection 'debug'
+[0m00:09:51.958895 [debug] [MainThread]: Using athena connection "debug"
+[0m00:09:51.958895 [debug] [MainThread]: On debug: select 1 as id
+[0m00:09:51.958895 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m00:10:29.600107 [debug] [MainThread]: On debug: Close
+[0m00:10:29.606644 [error] [MainThread]: Encountered an error:
+
+[0m00:10:29.606644 [error] [MainThread]: Traceback (most recent call last):
+  File "C:\Users\AKARSH\Downloads\dbt_athen_iceberg\venv\Lib\site-packages\dbt\cli\requires.py", line 178, in wrapper
+    result, success = func(*args, **kwargs)
+                      ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\AKARSH\Downloads\dbt_athen_iceberg\venv\Lib\site-packages\dbt\cli\requires.py", line 128, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\AKARSH\Downloads\dbt_athen_iceberg\venv\Lib\site-packages\dbt\cli\main.py", line 420, in debug
+    results = task.run()
+              ^^^^^^^^^^
+  File "C:\Users\AKARSH\Downloads\dbt_athen_iceberg\venv\Lib\site-packages\dbt\task\debug.py", line 144, in run
+    connection_status = self.test_connection()
+                        ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\AKARSH\Downloads\dbt_athen_iceberg\venv\Lib\site-packages\dbt\task\debug.py", line 465, in test_connection
+    connection_result = self.attempt_connection(self.profile)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\AKARSH\Downloads\dbt_athen_iceberg\venv\Lib\site-packages\dbt\task\debug.py", line 443, in attempt_connection
+    adapter.debug_query()
+  File "C:\Users\AKARSH\Downloads\dbt_athen_iceberg\venv\Lib\site-packages\dbt\adapters\base\impl.py", line 415, in debug_query
+    self.execute("select 1 as id")
+  File "C:\Users\AKARSH\Downloads\dbt_athen_iceberg\venv\Lib\site-packages\dbt_common\record.py", line 538, in record_replay_wrapper
+    return func_to_record(*call_args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\AKARSH\Downloads\dbt_athen_iceberg\venv\Lib\site-packages\dbt\adapters\base\impl.py", line 461, in execute
+    return self.connections.execute(sql=sql, auto_begin=auto_begin, fetch=fetch, limit=limit)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\AKARSH\Downloads\dbt_athen_iceberg\venv\Lib\site-packages\dbt\adapters\sql\connections.py", line 219, in execute
+    _, cursor = self.add_query(sql, auto_begin)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\AKARSH\Downloads\dbt_athen_iceberg\venv\Lib\site-packages\dbt\adapters\sql\connections.py", line 148, in add_query
+    _execute_query_with_retry(
+  File "C:\Users\AKARSH\Downloads\dbt_athen_iceberg\venv\Lib\site-packages\dbt\adapters\sql\connections.py", line 97, in _execute_query_with_retry
+    cursor.execute(sql, bindings)
+  File "C:\Users\AKARSH\Downloads\dbt_athen_iceberg\venv\Lib\site-packages\dbt\adapters\athena\connections.py", line 229, in execute
+    return inner()
+           ^^^^^^^
+  File "C:\Users\AKARSH\Downloads\dbt_athen_iceberg\venv\Lib\site-packages\tenacity\__init__.py", line 338, in wrapped_f
+    return copy(f, *args, **kw)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\AKARSH\Downloads\dbt_athen_iceberg\venv\Lib\site-packages\tenacity\__init__.py", line 487, in __call__
+    self.sleep(do)
+  File "C:\Users\AKARSH\Downloads\dbt_athen_iceberg\venv\Lib\site-packages\tenacity\nap.py", line 31, in sleep
+    time.sleep(seconds)
+KeyboardInterrupt
+
+[0m00:10:29.627807 [debug] [MainThread]: Command `dbt debug` failed at 00:10:29.627807 after 38.75 seconds
+[0m00:10:29.631215 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m00:10:29.635166 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000014B99D0A790>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000014B930FA610>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000014B930FA5D0>]}
+[0m00:10:29.636227 [debug] [MainThread]: Flushing usage events
+[0m00:10:30.566972 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m00:10:34.473163 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002175A6A1E10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002175A674990>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002175A6A0F50>]}
+
+
+============================== 00:10:34.477169 | 4f9ff9a6-6094-45c9-a0b4-321c358f56ee ==============================
+[0m00:10:34.477169 [info ] [MainThread]: Running with dbt=1.10.15
+[0m00:10:34.479173 [debug] [MainThread]: running dbt with arguments {'invocation_command': 'dbt debug', 'no_print': 'None', 'write_json': 'True', 'printer_width': '80', 'profiles_dir': 'C:\\Users\\AKARSH\\.dbt', 'warn_error': 'None', 'indirect_selection': 'eager', 'partial_parse': 'True', 'static_parser': 'True', 'send_anonymous_usage_stats': 'True', 'log_path': 'logs', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'fail_fast': 'False', 'use_experimental_parser': 'False', 'version_check': 'True', 'quiet': 'False', 'introspect': 'True', 'empty': 'None', 'log_cache_events': 'False', 'debug': 'False', 'log_format': 'default', 'use_colors': 'True', 'cache_selected_only': 'False', 'target_path': 'None'}
+[0m00:10:34.501120 [info ] [MainThread]: dbt version: 1.10.15
+[0m00:10:34.501120 [info ] [MainThread]: python version: 3.11.3
+[0m00:10:34.501120 [info ] [MainThread]: python path: C:\Users\AKARSH\Downloads\dbt_athen_iceberg\venv\Scripts\python.exe
+[0m00:10:34.501120 [info ] [MainThread]: os info: Windows-10-10.0.26100-SP0
+[0m00:10:35.009967 [info ] [MainThread]: Using profiles dir at C:\Users\AKARSH\.dbt
+[0m00:10:35.009967 [info ] [MainThread]: Using profiles.yml file at C:\Users\AKARSH\.dbt\profiles.yml
+[0m00:10:35.009967 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\AKARSH\Downloads\dbt_athen_iceberg\dbt_project.yml
+[0m00:10:35.020240 [info ] [MainThread]: adapter type: athena
+[0m00:10:35.020240 [info ] [MainThread]: adapter version: 1.9.5
+[0m00:10:35.020240 [info ] [MainThread]: Configuration:
+[0m00:10:35.023317 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m00:10:35.024303 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m00:10:35.024303 [info ] [MainThread]: Required dependencies:
+[0m00:10:35.024303 [debug] [MainThread]: Executing "git --help"
+[0m00:10:35.067457 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--bare]\n           [--git-dir=<path>] [--work-tree=<path>] [--namespace=<name>]\n           [--super-prefix=<path>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone     Clone a repository into a new directory\n   init      Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add       Add file contents to the index\n   mv        Move or rename a file, a directory, or a symlink\n   restore   Restore working tree files\n   rm        Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect    Use binary search to find the commit that introduced a bug\n   diff      Show changes between commits, commit and working tree, etc\n   grep      Print lines matching a pattern\n   log       Show commit logs\n   show      Show various types of objects\n   status    Show the working tree status\n\ngrow, mark and tweak your common history\n   branch    List, create, or delete branches\n   commit    Record changes to the repository\n   merge     Join two or more development histories together\n   rebase    Reapply commits on top of another base tip\n   reset     Reset current HEAD to the specified state\n   switch    Switch branches\n   tag       Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch     Download objects and refs from another repository\n   pull      Fetch from and integrate with another repository or a local branch\n   push      Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m00:10:35.067457 [debug] [MainThread]: STDERR: "b''"
+[0m00:10:35.067457 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m00:10:35.067457 [info ] [MainThread]: Connection:
+[0m00:10:35.067457 [info ] [MainThread]:   s3_staging_dir: s3://dbtathenabucket/athenaoutput/
+[0m00:10:35.067457 [info ] [MainThread]:   work_group: None
+[0m00:10:35.067457 [info ] [MainThread]:   skip_workgroup_check: False
+[0m00:10:35.067457 [info ] [MainThread]:   region_name: ap-south-1
+[0m00:10:35.082748 [info ] [MainThread]:   database: AwsDataCatalog
+[0m00:10:35.082748 [info ] [MainThread]:   schema: dbtathenaordertable
+[0m00:10:35.084049 [info ] [MainThread]:   poll_interval: 1.0
+[0m00:10:35.085056 [info ] [MainThread]:   aws_profile_name: None
+[0m00:10:35.086023 [info ] [MainThread]:   aws_access_key_id: AKIAQK6PQ43XDRXSZRL2
+[0m00:10:35.086023 [info ] [MainThread]:   endpoint_url: None
+[0m00:10:35.086023 [info ] [MainThread]:   s3_data_dir: s3://dbtathenabucket/athenaoutput/
+[0m00:10:35.086023 [info ] [MainThread]:   s3_data_naming: schema_table_unique
+[0m00:10:35.086023 [info ] [MainThread]:   s3_tmp_table_dir: None
+[0m00:10:35.086023 [info ] [MainThread]:   debug_query_state: False
+[0m00:10:35.086023 [info ] [MainThread]:   seed_s3_upload_args: None
+[0m00:10:35.086023 [info ] [MainThread]:   lf_tags_database: None
+[0m00:10:35.086023 [info ] [MainThread]:   spark_work_group: None
+[0m00:10:35.086023 [info ] [MainThread]: Registered adapter: athena=1.9.5
+[0m00:10:35.450902 [debug] [MainThread]: Acquiring new athena connection 'debug'
+[0m00:10:35.450902 [debug] [MainThread]: Using athena connection "debug"
+[0m00:10:35.466278 [debug] [MainThread]: On debug: select 1 as id
+[0m00:10:35.466278 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m00:12:07.132977 [debug] [MainThread]: On debug: Close
+[0m00:12:07.132977 [error] [MainThread]: Encountered an error:
+
+[0m00:12:07.143216 [error] [MainThread]: Traceback (most recent call last):
+  File "C:\Users\AKARSH\Downloads\dbt_athen_iceberg\venv\Lib\site-packages\dbt\cli\requires.py", line 178, in wrapper
+    result, success = func(*args, **kwargs)
+                      ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\AKARSH\Downloads\dbt_athen_iceberg\venv\Lib\site-packages\dbt\cli\requires.py", line 128, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\AKARSH\Downloads\dbt_athen_iceberg\venv\Lib\site-packages\dbt\cli\main.py", line 420, in debug
+    results = task.run()
+              ^^^^^^^^^^
+  File "C:\Users\AKARSH\Downloads\dbt_athen_iceberg\venv\Lib\site-packages\dbt\task\debug.py", line 144, in run
+    connection_status = self.test_connection()
+                        ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\AKARSH\Downloads\dbt_athen_iceberg\venv\Lib\site-packages\dbt\task\debug.py", line 465, in test_connection
+    connection_result = self.attempt_connection(self.profile)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\AKARSH\Downloads\dbt_athen_iceberg\venv\Lib\site-packages\dbt\task\debug.py", line 443, in attempt_connection
+    adapter.debug_query()
+  File "C:\Users\AKARSH\Downloads\dbt_athen_iceberg\venv\Lib\site-packages\dbt\adapters\base\impl.py", line 415, in debug_query
+    self.execute("select 1 as id")
+  File "C:\Users\AKARSH\Downloads\dbt_athen_iceberg\venv\Lib\site-packages\dbt_common\record.py", line 538, in record_replay_wrapper
+    return func_to_record(*call_args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\AKARSH\Downloads\dbt_athen_iceberg\venv\Lib\site-packages\dbt\adapters\base\impl.py", line 461, in execute
+    return self.connections.execute(sql=sql, auto_begin=auto_begin, fetch=fetch, limit=limit)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\AKARSH\Downloads\dbt_athen_iceberg\venv\Lib\site-packages\dbt\adapters\sql\connections.py", line 219, in execute
+    _, cursor = self.add_query(sql, auto_begin)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\AKARSH\Downloads\dbt_athen_iceberg\venv\Lib\site-packages\dbt\adapters\sql\connections.py", line 148, in add_query
+    _execute_query_with_retry(
+  File "C:\Users\AKARSH\Downloads\dbt_athen_iceberg\venv\Lib\site-packages\dbt\adapters\sql\connections.py", line 97, in _execute_query_with_retry
+    cursor.execute(sql, bindings)
+  File "C:\Users\AKARSH\Downloads\dbt_athen_iceberg\venv\Lib\site-packages\dbt\adapters\athena\connections.py", line 229, in execute
+    return inner()
+           ^^^^^^^
+  File "C:\Users\AKARSH\Downloads\dbt_athen_iceberg\venv\Lib\site-packages\tenacity\__init__.py", line 338, in wrapped_f
+    return copy(f, *args, **kw)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\AKARSH\Downloads\dbt_athen_iceberg\venv\Lib\site-packages\tenacity\__init__.py", line 487, in __call__
+    self.sleep(do)
+  File "C:\Users\AKARSH\Downloads\dbt_athen_iceberg\venv\Lib\site-packages\tenacity\nap.py", line 31, in sleep
+    time.sleep(seconds)
+KeyboardInterrupt
+
+[0m00:12:07.143216 [debug] [MainThread]: Command `dbt debug` failed at 00:12:07.143216 after 92.76 seconds
+[0m00:12:07.143216 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m00:12:07.148681 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002175A6A2710>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000217539CA610>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000217539CA5D0>]}
+[0m00:12:07.148681 [debug] [MainThread]: Flushing usage events
+[0m00:12:08.027325 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m00:12:11.918689 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002E52E893F50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002E52E82AE10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002E52E892610>]}
+
+
+============================== 00:12:11.924202 | 94d7609c-6443-437c-aa58-8ff4a4ee5aad ==============================
+[0m00:12:11.924202 [info ] [MainThread]: Running with dbt=1.10.15
+[0m00:12:11.924713 [debug] [MainThread]: running dbt with arguments {'target_path': 'None', 'invocation_command': 'dbt debug', 'printer_width': '80', 'profiles_dir': 'C:\\Users\\AKARSH\\.dbt', 'log_format': 'default', 'warn_error': 'None', 'indirect_selection': 'eager', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'log_path': 'logs', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'static_parser': 'True', 'use_experimental_parser': 'False', 'version_check': 'True', 'introspect': 'True', 'quiet': 'False', 'empty': 'None', 'log_cache_events': 'False', 'debug': 'False', 'no_print': 'None', 'use_colors': 'True', 'cache_selected_only': 'False', 'write_json': 'True'}
+[0m00:12:11.953914 [info ] [MainThread]: dbt version: 1.10.15
+[0m00:12:11.955397 [info ] [MainThread]: python version: 3.11.3
+[0m00:12:11.956316 [info ] [MainThread]: python path: C:\Users\AKARSH\Downloads\dbt_athen_iceberg\venv\Scripts\python.exe
+[0m00:12:11.956316 [info ] [MainThread]: os info: Windows-10-10.0.26100-SP0
+[0m00:12:12.497758 [info ] [MainThread]: Using profiles dir at C:\Users\AKARSH\.dbt
+[0m00:12:12.497758 [info ] [MainThread]: Using profiles.yml file at C:\Users\AKARSH\.dbt\profiles.yml
+[0m00:12:12.497758 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\AKARSH\Downloads\dbt_athen_iceberg\dbt_project.yml
+[0m00:12:12.507856 [info ] [MainThread]: adapter type: athena
+[0m00:12:12.509514 [info ] [MainThread]: adapter version: 1.9.5
+[0m00:12:12.509514 [info ] [MainThread]: Configuration:
+[0m00:12:12.509514 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m00:12:12.512345 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m00:12:12.513344 [info ] [MainThread]: Required dependencies:
+[0m00:12:12.514072 [debug] [MainThread]: Executing "git --help"
+[0m00:12:12.564548 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--bare]\n           [--git-dir=<path>] [--work-tree=<path>] [--namespace=<name>]\n           [--super-prefix=<path>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone     Clone a repository into a new directory\n   init      Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add       Add file contents to the index\n   mv        Move or rename a file, a directory, or a symlink\n   restore   Restore working tree files\n   rm        Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect    Use binary search to find the commit that introduced a bug\n   diff      Show changes between commits, commit and working tree, etc\n   grep      Print lines matching a pattern\n   log       Show commit logs\n   show      Show various types of objects\n   status    Show the working tree status\n\ngrow, mark and tweak your common history\n   branch    List, create, or delete branches\n   commit    Record changes to the repository\n   merge     Join two or more development histories together\n   rebase    Reapply commits on top of another base tip\n   reset     Reset current HEAD to the specified state\n   switch    Switch branches\n   tag       Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch     Download objects and refs from another repository\n   pull      Fetch from and integrate with another repository or a local branch\n   push      Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m00:12:12.565597 [debug] [MainThread]: STDERR: "b''"
+[0m00:12:12.565597 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m00:12:12.565597 [info ] [MainThread]: Connection:
+[0m00:12:12.565597 [info ] [MainThread]:   s3_staging_dir: s3://dbtathenabucket/athenaoutput/
+[0m00:12:12.568710 [info ] [MainThread]:   work_group: None
+[0m00:12:12.568710 [info ] [MainThread]:   skip_workgroup_check: False
+[0m00:12:12.568710 [info ] [MainThread]:   region_name: ap-south-1
+[0m00:12:12.570813 [info ] [MainThread]:   database: AwsDataCatalog
+[0m00:12:12.570813 [info ] [MainThread]:   schema: dbtathenadatabase
+[0m00:12:12.570813 [info ] [MainThread]:   poll_interval: 1.0
+[0m00:12:12.570813 [info ] [MainThread]:   aws_profile_name: None
+[0m00:12:12.570813 [info ] [MainThread]:   aws_access_key_id: AKIAQK6PQ43XDRXSZRL2
+[0m00:12:12.574854 [info ] [MainThread]:   endpoint_url: None
+[0m00:12:12.574854 [info ] [MainThread]:   s3_data_dir: s3://dbtathenabucket/athenaoutput/
+[0m00:12:12.574854 [info ] [MainThread]:   s3_data_naming: schema_table_unique
+[0m00:12:12.574854 [info ] [MainThread]:   s3_tmp_table_dir: None
+[0m00:12:12.574854 [info ] [MainThread]:   debug_query_state: False
+[0m00:12:12.579018 [info ] [MainThread]:   seed_s3_upload_args: None
+[0m00:12:12.580085 [info ] [MainThread]:   lf_tags_database: None
+[0m00:12:12.581060 [info ] [MainThread]:   spark_work_group: None
+[0m00:12:12.581060 [info ] [MainThread]: Registered adapter: athena=1.9.5
+[0m00:12:12.967797 [debug] [MainThread]: Acquiring new athena connection 'debug'
+[0m00:12:12.968848 [debug] [MainThread]: Using athena connection "debug"
+[0m00:12:12.969854 [debug] [MainThread]: On debug: select 1 as id
+[0m00:12:12.969854 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m00:14:30.456698 [debug] [MainThread]: dbt.adapters.athena.constants adapter: Error running SQL: select 1 as id
+[0m00:14:30.456698 [debug] [MainThread]: On debug: Close
+[0m00:14:30.456698 [info ] [MainThread]:   Connection test: [[31mERROR[0m]
+
+[0m00:14:30.456698 [info ] [MainThread]: [31m2 checks failed:[0m
+[0m00:14:30.456698 [info ] [MainThread]: Project loading failed for the following reason:
+ project path <C:\Users\AKARSH\Downloads\dbt_athen_iceberg\dbt_project.yml> not found
+
+[0m00:14:30.456698 [info ] [MainThread]: dbt was unable to connect to the specified database.
+The database returned the following error:
+
+  >Runtime Error
+  An error occurred (InvalidRequestException) when calling the StartQueryExecution operation: Unable to verify/create output bucket dbtathenabucket
+
+Check your database credentials and try again. For more information, visit:
+https://docs.getdbt.com/docs/configure-your-profile
+
+
+[0m00:14:30.472147 [debug] [MainThread]: Command `dbt debug` failed at 00:14:30.472147 after 138.65 seconds
+[0m00:14:30.472147 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m00:14:30.472147 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002E52E893050>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002E530E03110>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002E527B6A610>]}
+[0m00:14:30.472147 [debug] [MainThread]: Flushing usage events
+[0m00:14:31.376298 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m00:15:45.697235 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002AF687E9B10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002AF651C3510>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002AF687EA150>]}
+
+
+============================== 00:15:45.698247 | 768b3db1-9515-47a2-b405-86b54ac10010 ==============================
+[0m00:15:45.698247 [info ] [MainThread]: Running with dbt=1.10.15
+[0m00:15:45.698247 [debug] [MainThread]: running dbt with arguments {'log_format': 'default', 'cache_selected_only': 'False', 'use_colors': 'True', 'profiles_dir': 'C:\\Users\\AKARSH\\.dbt', 'write_json': 'True', 'warn_error': 'None', 'static_parser': 'True', 'partial_parse': 'True', 'log_path': 'logs', 'send_anonymous_usage_stats': 'True', 'fail_fast': 'False', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'indirect_selection': 'eager', 'version_check': 'True', 'use_experimental_parser': 'False', 'quiet': 'False', 'introspect': 'True', 'empty': 'None', 'log_cache_events': 'False', 'debug': 'False', 'no_print': 'None', 'invocation_command': 'dbt debug', 'printer_width': '80', 'target_path': 'None'}
+[0m00:15:45.717339 [info ] [MainThread]: dbt version: 1.10.15
+[0m00:15:45.717339 [info ] [MainThread]: python version: 3.11.3
+[0m00:15:45.717339 [info ] [MainThread]: python path: C:\Users\AKARSH\Downloads\dbt_athen_iceberg\venv\Scripts\python.exe
+[0m00:15:45.717339 [info ] [MainThread]: os info: Windows-10-10.0.26100-SP0
+[0m00:15:46.243755 [info ] [MainThread]: Using profiles dir at C:\Users\AKARSH\.dbt
+[0m00:15:46.244293 [info ] [MainThread]: Using profiles.yml file at C:\Users\AKARSH\.dbt\profiles.yml
+[0m00:15:46.245407 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\AKARSH\Downloads\dbt_athen_iceberg\dbt_project.yml
+[0m00:15:46.247376 [info ] [MainThread]: adapter type: athena
+[0m00:15:46.247376 [info ] [MainThread]: adapter version: 1.9.5
+[0m00:15:46.247376 [info ] [MainThread]: Configuration:
+[0m00:15:46.247376 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m00:15:46.247376 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m00:15:46.247376 [info ] [MainThread]: Required dependencies:
+[0m00:15:46.247376 [debug] [MainThread]: Executing "git --help"
+[0m00:15:46.298367 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--bare]\n           [--git-dir=<path>] [--work-tree=<path>] [--namespace=<name>]\n           [--super-prefix=<path>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone     Clone a repository into a new directory\n   init      Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add       Add file contents to the index\n   mv        Move or rename a file, a directory, or a symlink\n   restore   Restore working tree files\n   rm        Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect    Use binary search to find the commit that introduced a bug\n   diff      Show changes between commits, commit and working tree, etc\n   grep      Print lines matching a pattern\n   log       Show commit logs\n   show      Show various types of objects\n   status    Show the working tree status\n\ngrow, mark and tweak your common history\n   branch    List, create, or delete branches\n   commit    Record changes to the repository\n   merge     Join two or more development histories together\n   rebase    Reapply commits on top of another base tip\n   reset     Reset current HEAD to the specified state\n   switch    Switch branches\n   tag       Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch     Download objects and refs from another repository\n   pull      Fetch from and integrate with another repository or a local branch\n   push      Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m00:15:46.298367 [debug] [MainThread]: STDERR: "b''"
+[0m00:15:46.298367 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m00:15:46.298367 [info ] [MainThread]: Connection:
+[0m00:15:46.298367 [info ] [MainThread]:   s3_staging_dir: s3://dbtathenabucket/athenaoutput/
+[0m00:15:46.309640 [info ] [MainThread]:   work_group: None
+[0m00:15:46.309640 [info ] [MainThread]:   skip_workgroup_check: False
+[0m00:15:46.309640 [info ] [MainThread]:   region_name: ap-south-1
+[0m00:15:46.309640 [info ] [MainThread]:   database: AwsDataCatalog
+[0m00:15:46.309640 [info ] [MainThread]:   schema: dbtathenadatabase
+[0m00:15:46.313235 [info ] [MainThread]:   poll_interval: 1.0
+[0m00:15:46.315001 [info ] [MainThread]:   aws_profile_name: None
+[0m00:15:46.315001 [info ] [MainThread]:   aws_access_key_id: AKIAQK6PQ43XDRXSZRL2
+[0m00:15:46.315001 [info ] [MainThread]:   endpoint_url: None
+[0m00:15:46.315001 [info ] [MainThread]:   s3_data_dir: s3://dbtathenabucket/athenaoutput/
+[0m00:15:46.315001 [info ] [MainThread]:   s3_data_naming: schema_table_unique
+[0m00:15:46.315001 [info ] [MainThread]:   s3_tmp_table_dir: None
+[0m00:15:46.315001 [info ] [MainThread]:   debug_query_state: False
+[0m00:15:46.315001 [info ] [MainThread]:   seed_s3_upload_args: None
+[0m00:15:46.315001 [info ] [MainThread]:   lf_tags_database: None
+[0m00:15:46.315001 [info ] [MainThread]:   spark_work_group: None
+[0m00:15:46.315001 [info ] [MainThread]: Registered adapter: athena=1.9.5
+[0m00:15:46.689392 [debug] [MainThread]: Acquiring new athena connection 'debug'
+[0m00:15:46.689392 [debug] [MainThread]: Using athena connection "debug"
+[0m00:15:46.689392 [debug] [MainThread]: On debug: select 1 as id
+[0m00:15:46.689392 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m00:18:07.994071 [debug] [MainThread]: dbt.adapters.athena.constants adapter: Error running SQL: select 1 as id
+[0m00:18:08.002573 [debug] [MainThread]: On debug: Close
+[0m00:18:08.002573 [info ] [MainThread]:   Connection test: [[31mERROR[0m]
+
+[0m00:18:08.002573 [info ] [MainThread]: [31m2 checks failed:[0m
+[0m00:18:08.002573 [info ] [MainThread]: Project loading failed for the following reason:
+ project path <C:\Users\AKARSH\Downloads\dbt_athen_iceberg\dbt_project.yml> not found
+
+[0m00:18:08.009684 [info ] [MainThread]: dbt was unable to connect to the specified database.
+The database returned the following error:
+
+  >Runtime Error
+  An error occurred (InvalidRequestException) when calling the StartQueryExecution operation: Unable to verify/create output bucket dbtathenabucket
+
+Check your database credentials and try again. For more information, visit:
+https://docs.getdbt.com/docs/configure-your-profile
+
+
+[0m00:18:08.012791 [debug] [MainThread]: Command `dbt debug` failed at 00:18:08.012791 after 142.42 seconds
+[0m00:18:08.013791 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m00:18:08.013791 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002AF687EA090>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002AF6A971CD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002AF61B6A610>]}
+[0m00:18:08.014790 [debug] [MainThread]: Flushing usage events
+[0m00:18:08.897976 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m00:36:27.776824 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000025A64FB3E10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000025A64F5CFD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000025A64F849D0>]}
+
+
+============================== 00:36:27.784915 | f4871358-e751-4191-89c3-72b91a45d035 ==============================
+[0m00:36:27.784915 [info ] [MainThread]: Running with dbt=1.10.15
+[0m00:36:27.786074 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'target_path': 'None', 'log_format': 'default', 'use_colors': 'True', 'no_print': 'None', 'warn_error': 'None', 'log_path': 'logs', 'fail_fast': 'False', 'indirect_selection': 'eager', 'send_anonymous_usage_stats': 'True', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'partial_parse': 'True', 'version_check': 'True', 'use_experimental_parser': 'False', 'introspect': 'True', 'quiet': 'False', 'empty': 'None', 'log_cache_events': 'False', 'debug': 'False', 'profiles_dir': 'C:\\Users\\AKARSH\\.dbt', 'invocation_command': 'dbt debug', 'cache_selected_only': 'False', 'write_json': 'True'}
+[0m00:36:27.824294 [info ] [MainThread]: dbt version: 1.10.15
+[0m00:36:27.825346 [info ] [MainThread]: python version: 3.11.3
+[0m00:36:27.825346 [info ] [MainThread]: python path: C:\Users\AKARSH\Downloads\dbt_athen_iceberg\venv\Scripts\python.exe
+[0m00:36:27.826369 [info ] [MainThread]: os info: Windows-10-10.0.26100-SP0
+[0m00:36:28.530540 [info ] [MainThread]: Using profiles dir at C:\Users\AKARSH\.dbt
+[0m00:36:28.530540 [info ] [MainThread]: Using profiles.yml file at C:\Users\AKARSH\.dbt\profiles.yml
+[0m00:36:28.530540 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\AKARSH\Downloads\dbt_athen_iceberg\dbt_project.yml
+[0m00:36:28.530540 [info ] [MainThread]: adapter type: athena
+[0m00:36:28.530540 [info ] [MainThread]: adapter version: 1.9.5
+[0m00:36:28.530540 [info ] [MainThread]: Configuration:
+[0m00:36:28.546025 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m00:36:28.547327 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m00:36:28.548531 [info ] [MainThread]: Required dependencies:
+[0m00:36:28.548531 [debug] [MainThread]: Executing "git --help"
+[0m00:36:28.590254 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--bare]\n           [--git-dir=<path>] [--work-tree=<path>] [--namespace=<name>]\n           [--super-prefix=<path>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone     Clone a repository into a new directory\n   init      Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add       Add file contents to the index\n   mv        Move or rename a file, a directory, or a symlink\n   restore   Restore working tree files\n   rm        Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect    Use binary search to find the commit that introduced a bug\n   diff      Show changes between commits, commit and working tree, etc\n   grep      Print lines matching a pattern\n   log       Show commit logs\n   show      Show various types of objects\n   status    Show the working tree status\n\ngrow, mark and tweak your common history\n   branch    List, create, or delete branches\n   commit    Record changes to the repository\n   merge     Join two or more development histories together\n   rebase    Reapply commits on top of another base tip\n   reset     Reset current HEAD to the specified state\n   switch    Switch branches\n   tag       Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch     Download objects and refs from another repository\n   pull      Fetch from and integrate with another repository or a local branch\n   push      Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m00:36:28.590254 [debug] [MainThread]: STDERR: "b''"
+[0m00:36:28.590254 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m00:36:28.590254 [info ] [MainThread]: Connection:
+[0m00:36:28.590254 [info ] [MainThread]:   s3_staging_dir: s3://dbtathenabucket/athenaoutput/
+[0m00:36:28.605350 [info ] [MainThread]:   work_group: None
+[0m00:36:28.606582 [info ] [MainThread]:   skip_workgroup_check: False
+[0m00:36:28.606582 [info ] [MainThread]:   region_name: ap-south-1
+[0m00:36:28.606582 [info ] [MainThread]:   database: AwsDataCatalog
+[0m00:36:28.607963 [info ] [MainThread]:   schema: dbtathenadatabase
+[0m00:36:28.607963 [info ] [MainThread]:   poll_interval: 1.0
+[0m00:36:28.609194 [info ] [MainThread]:   aws_profile_name: None
+[0m00:36:28.610501 [info ] [MainThread]:   aws_access_key_id: AKIAQK6PQ43XDRXSZRL2
+[0m00:36:28.611564 [info ] [MainThread]:   endpoint_url: None
+[0m00:36:28.612575 [info ] [MainThread]:   s3_data_dir: s3://dbtathenabucket/athenaoutput/
+[0m00:36:28.613581 [info ] [MainThread]:   s3_data_naming: schema_table_unique
+[0m00:36:28.613581 [info ] [MainThread]:   s3_tmp_table_dir: None
+[0m00:36:28.614786 [info ] [MainThread]:   debug_query_state: False
+[0m00:36:28.614786 [info ] [MainThread]:   seed_s3_upload_args: None
+[0m00:36:28.615976 [info ] [MainThread]:   lf_tags_database: None
+[0m00:36:28.617116 [info ] [MainThread]:   spark_work_group: None
+[0m00:36:28.617116 [info ] [MainThread]: Registered adapter: athena=1.9.5
+[0m00:36:29.002603 [debug] [MainThread]: Acquiring new athena connection 'debug'
+[0m00:36:29.002603 [debug] [MainThread]: Using athena connection "debug"
+[0m00:36:29.003778 [debug] [MainThread]: On debug: select 1 as id
+[0m00:36:29.003778 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m00:36:29.800667 [debug] [MainThread]: dbt.adapters.athena.constants adapter: Athena query ID a908d26f-4d07-4e52-a79b-58e6d8d506bc
+[0m00:36:31.191356 [debug] [MainThread]: SQL status: OK -1 in 2.187 seconds
+[0m00:36:31.193364 [debug] [MainThread]: On debug: Close
+[0m00:36:31.194639 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m00:36:31.196694 [info ] [MainThread]: [31m1 check failed:[0m
+[0m00:36:31.198031 [info ] [MainThread]: Project loading failed for the following reason:
+ project path <C:\Users\AKARSH\Downloads\dbt_athen_iceberg\dbt_project.yml> not found
+
+[0m00:36:31.200157 [debug] [MainThread]: Command `dbt debug` failed at 00:36:31.200157 after 3.53 seconds
+[0m00:36:31.202222 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m00:36:31.203271 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000025A6803FC90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000025A5E2AA950>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000025A6824A950>]}
+[0m00:36:31.204322 [debug] [MainThread]: Flushing usage events
+[0m00:36:32.112175 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m00:41:43.697079 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C9FE4B1ED0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C9FE4ABBD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C9FE44A8D0>]}
+
+
+============================== 00:41:43.702735 | 74a9befc-18aa-4d05-b757-c97971a0fb1b ==============================
+[0m00:41:43.702735 [info ] [MainThread]: Running with dbt=1.10.15
+[0m00:41:43.703832 [debug] [MainThread]: running dbt with arguments {'cache_selected_only': 'False', 'no_print': 'None', 'log_format': 'default', 'target_path': 'None', 'invocation_command': 'dbt debug', 'warn_error': 'None', 'indirect_selection': 'eager', 'partial_parse': 'True', 'fail_fast': 'False', 'send_anonymous_usage_stats': 'True', 'log_path': 'logs', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'static_parser': 'True', 'version_check': 'True', 'use_experimental_parser': 'False', 'quiet': 'False', 'introspect': 'True', 'empty': 'None', 'log_cache_events': 'False', 'debug': 'False', 'profiles_dir': 'C:\\Users\\AKARSH\\.dbt', 'use_colors': 'True', 'printer_width': '80', 'write_json': 'True'}
+[0m00:41:43.732720 [info ] [MainThread]: dbt version: 1.10.15
+[0m00:41:43.734187 [info ] [MainThread]: python version: 3.11.3
+[0m00:41:43.735216 [info ] [MainThread]: python path: C:\Users\AKARSH\Downloads\dbt_athen_iceberg\venv\Scripts\python.exe
+[0m00:41:43.736087 [info ] [MainThread]: os info: Windows-10-10.0.26100-SP0
+[0m00:41:44.259129 [info ] [MainThread]: Using profiles dir at C:\Users\AKARSH\.dbt
+[0m00:41:44.260133 [info ] [MainThread]: Using profiles.yml file at C:\Users\AKARSH\.dbt\profiles.yml
+[0m00:41:44.261779 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\AKARSH\Downloads\dbt_athen_iceberg\dbt_project.yml
+[0m00:41:44.262883 [info ] [MainThread]: adapter type: athena
+[0m00:41:44.263922 [info ] [MainThread]: adapter version: 1.9.5
+[0m00:41:44.264989 [info ] [MainThread]: Configuration:
+[0m00:41:44.264989 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m00:41:44.266453 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m00:41:44.267459 [info ] [MainThread]: Required dependencies:
+[0m00:41:44.268281 [debug] [MainThread]: Executing "git --help"
+[0m00:41:44.369351 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--bare]\n           [--git-dir=<path>] [--work-tree=<path>] [--namespace=<name>]\n           [--super-prefix=<path>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone     Clone a repository into a new directory\n   init      Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add       Add file contents to the index\n   mv        Move or rename a file, a directory, or a symlink\n   restore   Restore working tree files\n   rm        Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect    Use binary search to find the commit that introduced a bug\n   diff      Show changes between commits, commit and working tree, etc\n   grep      Print lines matching a pattern\n   log       Show commit logs\n   show      Show various types of objects\n   status    Show the working tree status\n\ngrow, mark and tweak your common history\n   branch    List, create, or delete branches\n   commit    Record changes to the repository\n   merge     Join two or more development histories together\n   rebase    Reapply commits on top of another base tip\n   reset     Reset current HEAD to the specified state\n   switch    Switch branches\n   tag       Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch     Download objects and refs from another repository\n   pull      Fetch from and integrate with another repository or a local branch\n   push      Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m00:41:44.370423 [debug] [MainThread]: STDERR: "b''"
+[0m00:41:44.371432 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m00:41:44.371432 [info ] [MainThread]: Connection:
+[0m00:41:44.371432 [info ] [MainThread]:   s3_staging_dir: s3://dbtathenabucket/athenaoutput/
+[0m00:41:44.371432 [info ] [MainThread]:   work_group: None
+[0m00:41:44.371432 [info ] [MainThread]:   skip_workgroup_check: False
+[0m00:41:44.371432 [info ] [MainThread]:   region_name: ap-south-1
+[0m00:41:44.371432 [info ] [MainThread]:   database: AwsDataCatalog
+[0m00:41:44.371432 [info ] [MainThread]:   schema: dbtathenadatabase
+[0m00:41:44.371432 [info ] [MainThread]:   poll_interval: 1.0
+[0m00:41:44.371432 [info ] [MainThread]:   aws_profile_name: None
+[0m00:41:44.371432 [info ] [MainThread]:   aws_access_key_id: AKIAQK6PQ43XDRXSZRL2
+[0m00:41:44.371432 [info ] [MainThread]:   endpoint_url: None
+[0m00:41:44.371432 [info ] [MainThread]:   s3_data_dir: s3://dbtathenabucket/athenaoutput/
+[0m00:41:44.371432 [info ] [MainThread]:   s3_data_naming: schema_table_unique
+[0m00:41:44.371432 [info ] [MainThread]:   s3_tmp_table_dir: None
+[0m00:41:44.371432 [info ] [MainThread]:   debug_query_state: False
+[0m00:41:44.371432 [info ] [MainThread]:   seed_s3_upload_args: None
+[0m00:41:44.384900 [info ] [MainThread]:   lf_tags_database: None
+[0m00:41:44.386001 [info ] [MainThread]:   spark_work_group: None
+[0m00:41:44.387151 [info ] [MainThread]: Registered adapter: athena=1.9.5
+[0m00:41:44.770635 [debug] [MainThread]: Acquiring new athena connection 'debug'
+[0m00:41:44.771726 [debug] [MainThread]: Using athena connection "debug"
+[0m00:41:44.771726 [debug] [MainThread]: On debug: select 1 as id
+[0m00:41:44.773008 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m00:41:45.140608 [debug] [MainThread]: dbt.adapters.athena.constants adapter: Athena query ID 29a03b68-deff-474d-94f4-5cea1538d659
+[0m00:41:46.514079 [debug] [MainThread]: SQL status: OK -1 in 1.742 seconds
+[0m00:41:46.519104 [debug] [MainThread]: On debug: Close
+[0m00:41:46.519104 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m00:41:46.521458 [info ] [MainThread]: [31m1 check failed:[0m
+[0m00:41:46.521458 [info ] [MainThread]: Project loading failed for the following reason:
+ project path <C:\Users\AKARSH\Downloads\dbt_athen_iceberg\dbt_project.yml> not found
+
+[0m00:41:46.521458 [debug] [MainThread]: Command `dbt debug` failed at 00:41:46.521458 after 2.92 seconds
+[0m00:41:46.521458 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m00:41:46.521458 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C9F7A65410>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C9FE4B1E50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C9FE1EFFD0>]}
+[0m00:41:46.521458 [debug] [MainThread]: Flushing usage events
+[0m00:41:47.441321 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m00:42:57.087284 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002A2A564E310>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002A2A56A1190>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002A2A56A0D50>]}
+
+
+============================== 00:42:57.094223 | 33bcbfaa-9a45-40e8-acce-0d7733265940 ==============================
+[0m00:42:57.094223 [info ] [MainThread]: Running with dbt=1.10.15
+[0m00:42:57.094223 [debug] [MainThread]: running dbt with arguments {'log_format': 'default', 'no_print': 'None', 'target_path': 'None', 'printer_width': '80', 'invocation_command': 'dbt debug', 'warn_error': 'None', 'log_path': 'C:\\Users\\AKARSH\\Downloads\\dbt_athen_iceberg\\logs', 'fail_fast': 'False', 'indirect_selection': 'eager', 'send_anonymous_usage_stats': 'True', 'partial_parse': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'static_parser': 'True', 'use_experimental_parser': 'False', 'version_check': 'True', 'introspect': 'True', 'quiet': 'False', 'empty': 'None', 'log_cache_events': 'False', 'debug': 'False', 'profiles_dir': 'C:\\Users\\AKARSH\\.dbt', 'use_colors': 'True', 'cache_selected_only': 'False', 'write_json': 'True'}
+[0m00:42:57.110285 [info ] [MainThread]: dbt version: 1.10.15
+[0m00:42:57.110285 [info ] [MainThread]: python version: 3.11.3
+[0m00:42:57.123981 [info ] [MainThread]: python path: C:\Users\AKARSH\Downloads\dbt_athen_iceberg\venv\Scripts\python.exe
+[0m00:42:57.125635 [info ] [MainThread]: os info: Windows-10-10.0.26100-SP0
+[0m00:42:57.651865 [info ] [MainThread]: Using profiles dir at C:\Users\AKARSH\.dbt
+[0m00:42:57.653208 [info ] [MainThread]: Using profiles.yml file at C:\Users\AKARSH\.dbt\profiles.yml
+[0m00:42:57.654232 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\AKARSH\Downloads\dbt_athen_iceberg\dbt_project.yml
+[0m00:42:57.656507 [info ] [MainThread]: adapter type: athena
+[0m00:42:57.656964 [info ] [MainThread]: adapter version: 1.9.5
+[0m00:42:57.783479 [info ] [MainThread]: Configuration:
+[0m00:42:57.783479 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m00:42:57.786787 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m00:42:57.787793 [info ] [MainThread]: Required dependencies:
+[0m00:42:57.787793 [debug] [MainThread]: Executing "git --help"
+[0m00:42:57.838675 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--bare]\n           [--git-dir=<path>] [--work-tree=<path>] [--namespace=<name>]\n           [--super-prefix=<path>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone     Clone a repository into a new directory\n   init      Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add       Add file contents to the index\n   mv        Move or rename a file, a directory, or a symlink\n   restore   Restore working tree files\n   rm        Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect    Use binary search to find the commit that introduced a bug\n   diff      Show changes between commits, commit and working tree, etc\n   grep      Print lines matching a pattern\n   log       Show commit logs\n   show      Show various types of objects\n   status    Show the working tree status\n\ngrow, mark and tweak your common history\n   branch    List, create, or delete branches\n   commit    Record changes to the repository\n   merge     Join two or more development histories together\n   rebase    Reapply commits on top of another base tip\n   reset     Reset current HEAD to the specified state\n   switch    Switch branches\n   tag       Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch     Download objects and refs from another repository\n   pull      Fetch from and integrate with another repository or a local branch\n   push      Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m00:42:57.840221 [debug] [MainThread]: STDERR: "b''"
+[0m00:42:57.840594 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m00:42:57.842598 [info ] [MainThread]: Connection:
+[0m00:42:57.842598 [info ] [MainThread]:   s3_staging_dir: s3://dbtathenabucket/athenaoutput/
+[0m00:42:57.844071 [info ] [MainThread]:   work_group: None
+[0m00:42:57.844071 [info ] [MainThread]:   skip_workgroup_check: False
+[0m00:42:57.844071 [info ] [MainThread]:   region_name: ap-south-1
+[0m00:42:57.844071 [info ] [MainThread]:   database: AwsDataCatalog
+[0m00:42:57.846924 [info ] [MainThread]:   schema: dbtathenadatabase
+[0m00:42:57.846924 [info ] [MainThread]:   poll_interval: 1.0
+[0m00:42:57.846924 [info ] [MainThread]:   aws_profile_name: None
+[0m00:42:57.846924 [info ] [MainThread]:   aws_access_key_id: AKIAQK6PQ43XDRXSZRL2
+[0m00:42:57.846924 [info ] [MainThread]:   endpoint_url: None
+[0m00:42:57.846924 [info ] [MainThread]:   s3_data_dir: s3://dbtathenabucket/athenaoutput/
+[0m00:42:57.846924 [info ] [MainThread]:   s3_data_naming: schema_table_unique
+[0m00:42:57.846924 [info ] [MainThread]:   s3_tmp_table_dir: None
+[0m00:42:57.846924 [info ] [MainThread]:   debug_query_state: False
+[0m00:42:57.846924 [info ] [MainThread]:   seed_s3_upload_args: None
+[0m00:42:57.846924 [info ] [MainThread]:   lf_tags_database: None
+[0m00:42:57.855633 [info ] [MainThread]:   spark_work_group: None
+[0m00:42:57.856831 [info ] [MainThread]: Registered adapter: athena=1.9.5
+[0m00:42:58.223410 [debug] [MainThread]: Acquiring new athena connection 'debug'
+[0m00:42:58.223410 [debug] [MainThread]: Using athena connection "debug"
+[0m00:42:58.223410 [debug] [MainThread]: On debug: select 1 as id
+[0m00:42:58.223410 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m00:42:59.649233 [debug] [MainThread]: dbt.adapters.athena.constants adapter: Athena query ID fa686143-3b25-4f34-bd2c-d6b9345b0278
+[0m00:43:00.947597 [debug] [MainThread]: SQL status: OK -1 in 2.718 seconds
+[0m00:43:00.947597 [debug] [MainThread]: On debug: Close
+[0m00:43:00.957779 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m00:43:00.962886 [info ] [MainThread]: [32mAll checks passed![0m
+[0m00:43:00.962886 [debug] [MainThread]: Command `dbt debug` succeeded at 00:43:00.962886 after 3.96 seconds
+[0m00:43:00.962886 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m00:43:00.962886 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002A29EC85290>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002A2A5640290>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002A2A4E3F010>]}
+[0m00:43:00.962886 [debug] [MainThread]: Flushing usage events
+[0m00:43:01.856441 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m00:43:13.550763 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B4F668E3D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B4F66E0F10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B4F66E33D0>]}
+
+
+============================== 00:43:13.561503 | 48de8af9-8994-4c30-be5e-72777d3872a7 ==============================
+[0m00:43:13.561503 [info ] [MainThread]: Running with dbt=1.10.15
+[0m00:43:13.561503 [debug] [MainThread]: running dbt with arguments {'log_format': 'default', 'use_colors': 'True', 'no_print': 'None', 'target_path': 'None', 'cache_selected_only': 'False', 'warn_error': 'None', 'indirect_selection': 'eager', 'partial_parse': 'True', 'log_path': 'C:\\Users\\AKARSH\\Downloads\\dbt_athen_iceberg\\logs', 'send_anonymous_usage_stats': 'True', 'fail_fast': 'False', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'static_parser': 'True', 'use_experimental_parser': 'False', 'version_check': 'True', 'introspect': 'True', 'quiet': 'False', 'empty': 'False', 'log_cache_events': 'False', 'debug': 'False', 'profiles_dir': 'C:\\Users\\AKARSH\\.dbt', 'invocation_command': 'dbt run', 'printer_width': '80', 'write_json': 'True'}
+[0m00:43:14.339481 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '48de8af9-8994-4c30-be5e-72777d3872a7', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B4F8819ED0>]}
+[0m00:43:14.408593 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '48de8af9-8994-4c30-be5e-72777d3872a7', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B4F3048250>]}
+[0m00:43:14.412231 [info ] [MainThread]: Registered adapter: athena=1.9.5
+[0m00:43:14.809958 [debug] [MainThread]: checksum: 14a228079bd6df63ba81633f9a3cf44ecfaa31056ac397c602753ec895dbf885, vars: {}, profile: , target: , version: 1.10.15
+[0m00:43:14.809958 [info ] [MainThread]: Unable to do partial parsing because saved manifest not found. Starting full parse.
+[0m00:43:14.811850 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'partial_parser', 'label': '48de8af9-8994-4c30-be5e-72777d3872a7', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B4F8A67D10>]}
+[0m00:43:17.231713 [warn ] [MainThread]: [[33mWARNING[0m]: Configuration paths exist in your dbt_project.yml file which do not apply to any resources.
+There are 1 unused configuration paths:
+- models.dbtathenadev.example
+[0m00:43:17.237166 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '48de8af9-8994-4c30-be5e-72777d3872a7', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B4F88AB050>]}
+[0m00:43:17.289823 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\AKARSH\Downloads\dbt_athen_iceberg\target\manifest.json
+[0m00:43:17.309929 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\AKARSH\Downloads\dbt_athen_iceberg\target\semantic_manifest.json
+[0m00:43:17.342487 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '48de8af9-8994-4c30-be5e-72777d3872a7', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B4F8BF0110>]}
+[0m00:43:17.342487 [info ] [MainThread]: Found 486 macros
+[0m00:43:17.342487 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '48de8af9-8994-4c30-be5e-72777d3872a7', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B4F668FD10>]}
+[0m00:43:17.342487 [warn ] [MainThread]: Nothing to do. Try checking your model configs and model specification args
+[0m00:43:17.342487 [debug] [MainThread]: Command end result
+[0m00:43:17.367193 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\AKARSH\Downloads\dbt_athen_iceberg\target\manifest.json
+[0m00:43:17.367193 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\AKARSH\Downloads\dbt_athen_iceberg\target\semantic_manifest.json
+[0m00:43:17.367193 [debug] [MainThread]: Wrote artifact RunExecutionResult to C:\Users\AKARSH\Downloads\dbt_athen_iceberg\target\run_results.json
+[0m00:43:17.382220 [debug] [MainThread]: Command `dbt run` succeeded at 00:43:17.382220 after 3.91 seconds
+[0m00:43:17.382711 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B4F6430490>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B4EFD25290>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B4EFA4A950>]}
+[0m00:43:17.383710 [debug] [MainThread]: Flushing usage events
+[0m00:43:18.345842 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m00:52:19.694033 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DF74ABD8D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DF74B113D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DF74B12710>]}
+
+
+============================== 00:52:19.702822 | d6e668f2-c05e-4e15-a203-bea319546673 ==============================
+[0m00:52:19.702822 [info ] [MainThread]: Running with dbt=1.10.15
+[0m00:52:19.702822 [debug] [MainThread]: running dbt with arguments {'use_colors': 'True', 'cache_selected_only': 'False', 'profiles_dir': 'C:\\Users\\AKARSH\\.dbt', 'log_format': 'default', 'target_path': 'None', 'warn_error': 'None', 'static_parser': 'True', 'partial_parse': 'True', 'log_path': 'C:\\Users\\AKARSH\\Downloads\\dbt_athen_iceberg\\logs', 'send_anonymous_usage_stats': 'True', 'indirect_selection': 'eager', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'fail_fast': 'False', 'use_experimental_parser': 'False', 'version_check': 'True', 'introspect': 'True', 'quiet': 'False', 'empty': 'False', 'log_cache_events': 'False', 'debug': 'False', 'no_print': 'None', 'invocation_command': 'dbt run', 'printer_width': '80', 'write_json': 'True'}
+[0m00:52:20.386585 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'd6e668f2-c05e-4e15-a203-bea319546673', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DF76C6DED0>]}
+[0m00:52:20.460689 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'd6e668f2-c05e-4e15-a203-bea319546673', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DF71469F90>]}
+[0m00:52:20.463102 [info ] [MainThread]: Registered adapter: athena=1.9.5
+[0m00:52:20.830097 [debug] [MainThread]: checksum: 14a228079bd6df63ba81633f9a3cf44ecfaa31056ac397c602753ec895dbf885, vars: {}, profile: , target: , version: 1.10.15
+[0m00:52:20.968221 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m00:52:20.969282 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m00:52:20.969282 [warn ] [MainThread]: [[33mWARNING[0m]: Configuration paths exist in your dbt_project.yml file which do not apply to any resources.
+There are 1 unused configuration paths:
+- models.dbtathenadev.example
+[0m00:52:20.975082 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': 'd6e668f2-c05e-4e15-a203-bea319546673', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DF77025250>]}
+[0m00:52:21.029493 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\AKARSH\Downloads\dbt_athen_iceberg\target\manifest.json
+[0m00:52:21.032741 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\AKARSH\Downloads\dbt_athen_iceberg\target\semantic_manifest.json
+[0m00:52:21.065702 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': 'd6e668f2-c05e-4e15-a203-bea319546673', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DF76FE1A90>]}
+[0m00:52:21.065702 [info ] [MainThread]: Found 486 macros
+[0m00:52:21.065702 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'd6e668f2-c05e-4e15-a203-bea319546673', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DF76EFAD90>]}
+[0m00:52:21.065702 [warn ] [MainThread]: Nothing to do. Try checking your model configs and model specification args
+[0m00:52:21.070052 [debug] [MainThread]: Command end result
+[0m00:52:21.092797 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\AKARSH\Downloads\dbt_athen_iceberg\target\manifest.json
+[0m00:52:21.092797 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\AKARSH\Downloads\dbt_athen_iceberg\target\semantic_manifest.json
+[0m00:52:21.092797 [debug] [MainThread]: Wrote artifact RunExecutionResult to C:\Users\AKARSH\Downloads\dbt_athen_iceberg\target\run_results.json
+[0m00:52:21.092797 [debug] [MainThread]: Command `dbt run` succeeded at 00:52:21.092797 after 1.50 seconds
+[0m00:52:21.092797 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DF74AAA6D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DF6DDFA450>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DF6DDFA950>]}
+[0m00:52:21.108177 [debug] [MainThread]: Flushing usage events
+[0m00:52:22.025877 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m00:53:07.185906 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017CC9A20D90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017CC63B2DD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017CC9793E50>]}
+
+
+============================== 00:53:07.188716 | faf64b76-a5d6-4dd3-924d-e064e429e0be ==============================
+[0m00:53:07.188716 [info ] [MainThread]: Running with dbt=1.10.15
+[0m00:53:07.188716 [debug] [MainThread]: running dbt with arguments {'log_format': 'default', 'use_colors': 'True', 'write_json': 'True', 'profiles_dir': 'C:\\Users\\AKARSH\\.dbt', 'printer_width': '80', 'warn_error': 'None', 'indirect_selection': 'eager', 'partial_parse': 'True', 'static_parser': 'True', 'send_anonymous_usage_stats': 'True', 'log_path': 'C:\\Users\\AKARSH\\Downloads\\dbt_athen_iceberg\\logs', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'fail_fast': 'False', 'use_experimental_parser': 'False', 'version_check': 'True', 'quiet': 'False', 'introspect': 'True', 'empty': 'False', 'log_cache_events': 'False', 'debug': 'False', 'no_print': 'None', 'invocation_command': 'dbt run', 'cache_selected_only': 'False', 'target_path': 'None'}
+[0m00:53:07.870203 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'faf64b76-a5d6-4dd3-924d-e064e429e0be', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017CC91BF1D0>]}
+[0m00:53:07.941321 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'faf64b76-a5d6-4dd3-924d-e064e429e0be', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017CCBAA1F90>]}
+[0m00:53:07.944236 [info ] [MainThread]: Registered adapter: athena=1.9.5
+[0m00:53:08.335124 [debug] [MainThread]: checksum: 14a228079bd6df63ba81633f9a3cf44ecfaa31056ac397c602753ec895dbf885, vars: {}, profile: , target: , version: 1.10.15
+[0m00:53:08.426530 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m00:53:08.426530 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m00:53:08.426530 [warn ] [MainThread]: [[33mWARNING[0m]: Configuration paths exist in your dbt_project.yml file which do not apply to any resources.
+There are 1 unused configuration paths:
+- models.dbtathenadev.example
+[0m00:53:08.434782 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': 'faf64b76-a5d6-4dd3-924d-e064e429e0be', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017CCBF15F90>]}
+[0m00:53:08.494446 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\AKARSH\Downloads\dbt_athen_iceberg\target\manifest.json
+[0m00:53:08.497460 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\AKARSH\Downloads\dbt_athen_iceberg\target\semantic_manifest.json
+[0m00:53:08.527743 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': 'faf64b76-a5d6-4dd3-924d-e064e429e0be', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017CCBF20250>]}
+[0m00:53:08.527743 [info ] [MainThread]: Found 486 macros
+[0m00:53:08.527743 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'faf64b76-a5d6-4dd3-924d-e064e429e0be', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017CC99CFE50>]}
+[0m00:53:08.527743 [warn ] [MainThread]: Nothing to do. Try checking your model configs and model specification args
+[0m00:53:08.532644 [debug] [MainThread]: Command end result
+[0m00:53:08.558634 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\AKARSH\Downloads\dbt_athen_iceberg\target\manifest.json
+[0m00:53:08.558634 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\AKARSH\Downloads\dbt_athen_iceberg\target\semantic_manifest.json
+[0m00:53:08.569973 [debug] [MainThread]: Wrote artifact RunExecutionResult to C:\Users\AKARSH\Downloads\dbt_athen_iceberg\target\run_results.json
+[0m00:53:08.569973 [debug] [MainThread]: Command `dbt run` succeeded at 00:53:08.569973 after 1.47 seconds
+[0m00:53:08.571715 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017CC3015290>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017CC2D3A950>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017CC2D3A450>]}
+[0m00:53:08.571715 [debug] [MainThread]: Flushing usage events
+[0m00:53:09.554611 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m13:50:47.891988 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B6EEB31690>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B6EE873C90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B6EEB31B10>]}
+
+
+============================== 13:50:47.902207 | 73d6a11e-2653-4810-bc15-c8c96e3c6e6f ==============================
+[0m13:50:47.902207 [info ] [MainThread]: Running with dbt=1.10.15
+[0m13:50:47.902207 [debug] [MainThread]: running dbt with arguments {'cache_selected_only': 'False', 'no_print': 'None', 'log_format': 'default', 'invocation_command': 'dbt debug', 'write_json': 'True', 'warn_error': 'None', 'indirect_selection': 'eager', 'partial_parse': 'True', 'log_path': 'logs', 'send_anonymous_usage_stats': 'True', 'fail_fast': 'False', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'static_parser': 'True', 'use_experimental_parser': 'False', 'version_check': 'True', 'quiet': 'False', 'introspect': 'True', 'empty': 'None', 'log_cache_events': 'False', 'debug': 'False', 'profiles_dir': 'C:\\Users\\AKARSH\\.dbt', 'use_colors': 'True', 'printer_width': '80', 'target_path': 'None'}
+[0m13:50:47.988301 [info ] [MainThread]: dbt version: 1.10.15
+[0m13:50:47.988301 [info ] [MainThread]: python version: 3.11.3
+[0m13:50:47.992718 [info ] [MainThread]: python path: C:\Users\AKARSH\Downloads\dbt_athen_iceberg\venv\Scripts\python.exe
+[0m13:50:47.994153 [info ] [MainThread]: os info: Windows-10-10.0.26100-SP0
+[0m13:50:52.640431 [info ] [MainThread]: Using profiles dir at C:\Users\AKARSH\.dbt
+[0m13:50:52.640431 [info ] [MainThread]: Using profiles.yml file at C:\Users\AKARSH\.dbt\profiles.yml
+[0m13:50:52.652258 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\AKARSH\Downloads\dbt_athen_iceberg\dbt_project.yml
+[0m13:50:52.654133 [info ] [MainThread]: adapter type: athena
+[0m13:50:52.654772 [info ] [MainThread]: adapter version: 1.9.5
+[0m13:50:52.655438 [info ] [MainThread]: Configuration:
+[0m13:50:52.656330 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m13:50:52.657073 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m13:50:52.657730 [info ] [MainThread]: Required dependencies:
+[0m13:50:52.658413 [debug] [MainThread]: Executing "git --help"
+[0m13:50:52.720336 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--bare]\n           [--git-dir=<path>] [--work-tree=<path>] [--namespace=<name>]\n           [--super-prefix=<path>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone     Clone a repository into a new directory\n   init      Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add       Add file contents to the index\n   mv        Move or rename a file, a directory, or a symlink\n   restore   Restore working tree files\n   rm        Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect    Use binary search to find the commit that introduced a bug\n   diff      Show changes between commits, commit and working tree, etc\n   grep      Print lines matching a pattern\n   log       Show commit logs\n   show      Show various types of objects\n   status    Show the working tree status\n\ngrow, mark and tweak your common history\n   branch    List, create, or delete branches\n   commit    Record changes to the repository\n   merge     Join two or more development histories together\n   rebase    Reapply commits on top of another base tip\n   reset     Reset current HEAD to the specified state\n   switch    Switch branches\n   tag       Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch     Download objects and refs from another repository\n   pull      Fetch from and integrate with another repository or a local branch\n   push      Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m13:50:52.721651 [debug] [MainThread]: STDERR: "b''"
+[0m13:50:52.721651 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m13:50:52.722674 [info ] [MainThread]: Connection:
+[0m13:50:52.723651 [info ] [MainThread]:   s3_staging_dir: s3://dbtathenabucket/athenaoutput/
+[0m13:50:52.724215 [info ] [MainThread]:   work_group: None
+[0m13:50:52.724889 [info ] [MainThread]:   skip_workgroup_check: False
+[0m13:50:52.725893 [info ] [MainThread]:   region_name: ap-south-1
+[0m13:50:52.725893 [info ] [MainThread]:   database: AwsDataCatalog
+[0m13:50:52.726897 [info ] [MainThread]:   schema: dbtathenadatabase
+[0m13:50:52.727895 [info ] [MainThread]:   poll_interval: 1.0
+[0m13:50:52.730332 [info ] [MainThread]:   aws_profile_name: None
+[0m13:50:52.731337 [info ] [MainThread]:   aws_access_key_id: AKIAQK6PQ43XDRXSZRL2
+[0m13:50:52.732535 [info ] [MainThread]:   endpoint_url: None
+[0m13:50:52.733562 [info ] [MainThread]:   s3_data_dir: s3://dbtathenabucket/athenaoutput/
+[0m13:50:52.735923 [info ] [MainThread]:   s3_data_naming: schema_table_unique
+[0m13:50:52.735923 [info ] [MainThread]:   s3_tmp_table_dir: None
+[0m13:50:52.737056 [info ] [MainThread]:   debug_query_state: False
+[0m13:50:52.738551 [info ] [MainThread]:   seed_s3_upload_args: None
+[0m13:50:52.740563 [info ] [MainThread]:   lf_tags_database: None
+[0m13:50:52.742595 [info ] [MainThread]:   spark_work_group: None
+[0m13:50:52.744610 [info ] [MainThread]: Registered adapter: athena=1.9.5
+[0m13:50:53.248759 [debug] [MainThread]: Acquiring new athena connection 'debug'
+[0m13:50:53.248759 [debug] [MainThread]: Using athena connection "debug"
+[0m13:50:53.248759 [debug] [MainThread]: On debug: select 1 as id
+[0m13:50:53.248759 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m13:50:53.985386 [debug] [MainThread]: dbt.adapters.athena.constants adapter: Athena query ID 0ee2edd4-21ef-444e-934b-ed42120587ac
+[0m13:50:55.422588 [debug] [MainThread]: SQL status: OK -1 in 2.166 seconds
+[0m13:50:55.422588 [debug] [MainThread]: On debug: Close
+[0m13:50:55.422588 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m13:50:55.422588 [info ] [MainThread]: [31m1 check failed:[0m
+[0m13:50:55.422588 [info ] [MainThread]: Project loading failed for the following reason:
+ project path <C:\Users\AKARSH\Downloads\dbt_athen_iceberg\dbt_project.yml> not found
+
+[0m13:50:55.422588 [debug] [MainThread]: Command `dbt debug` failed at 13:50:55.422588 after 7.67 seconds
+[0m13:50:55.422588 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m13:50:55.422588 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B6E7E1A950>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B6EE871BD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B6EE873F10>]}
+[0m13:50:55.422588 [debug] [MainThread]: Flushing usage events
+[0m13:50:56.327281 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m15:07:02.176880 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022124F73010>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022128599150>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000221285BF7D0>]}
+
+
+============================== 15:07:02.182188 | a578a997-2a1f-4a05-b47b-363a034fe4b8 ==============================
+[0m15:07:02.182188 [info ] [MainThread]: Running with dbt=1.10.15
+[0m15:07:02.182188 [debug] [MainThread]: running dbt with arguments {'invocation_command': 'dbt run', 'target_path': 'None', 'log_format': 'default', 'profiles_dir': 'C:\\Users\\AKARSH\\.dbt', 'printer_width': '80', 'warn_error': 'None', 'static_parser': 'True', 'partial_parse': 'True', 'indirect_selection': 'eager', 'send_anonymous_usage_stats': 'True', 'fail_fast': 'False', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'log_path': 'logs', 'use_experimental_parser': 'False', 'version_check': 'True', 'quiet': 'False', 'introspect': 'True', 'empty': 'False', 'log_cache_events': 'False', 'debug': 'False', 'no_print': 'None', 'use_colors': 'True', 'cache_selected_only': 'False', 'write_json': 'True'}
+[0m15:07:02.182188 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path C:\Users\AKARSH\Downloads\dbt_athen_iceberg\dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m15:07:02.184781 [debug] [MainThread]: Command `dbt run` failed at 15:07:02.184781 after 0.11 seconds
+[0m15:07:02.184781 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022121C05290>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022128215A10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000221285BC290>]}
+[0m15:07:02.187069 [debug] [MainThread]: Flushing usage events
+[0m15:07:03.118013 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m19:12:38.258005 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000246E959AF10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000246E9602E90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000246E959AB10>]}
+
+
+============================== 19:12:38.267757 | e66a38ac-dbd2-4f94-a8c9-c03ddc844f24 ==============================
+[0m19:12:38.267757 [info ] [MainThread]: Running with dbt=1.10.15
+[0m19:12:38.268524 [debug] [MainThread]: running dbt with arguments {'log_format': 'default', 'target_path': 'None', 'invocation_command': 'dbt run', 'no_print': 'None', 'printer_width': '80', 'warn_error': 'None', 'static_parser': 'True', 'partial_parse': 'True', 'indirect_selection': 'eager', 'send_anonymous_usage_stats': 'True', 'fail_fast': 'False', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'log_path': 'logs', 'version_check': 'True', 'use_experimental_parser': 'False', 'introspect': 'True', 'quiet': 'False', 'empty': 'False', 'log_cache_events': 'False', 'debug': 'False', 'profiles_dir': 'C:\\Users\\AKARSH\\.dbt', 'use_colors': 'True', 'cache_selected_only': 'False', 'write_json': 'True'}
+[0m19:12:38.268524 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path C:\Users\AKARSH\Downloads\dbt_athen_iceberg\dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m19:12:38.270888 [debug] [MainThread]: Command `dbt run` failed at 19:12:38.270888 after 0.12 seconds
+[0m19:12:38.270888 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000246E28DA990>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000246E95ADF10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000246E95AD5D0>]}
+[0m19:12:38.270888 [debug] [MainThread]: Flushing usage events
+[0m19:12:39.257286 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m19:14:44.753055 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022521EA1AD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002251E7E75D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022521AF6D50>]}
+
+
+============================== 19:14:44.758266 | 23357e66-9f17-4778-af52-bdd71fd27dd2 ==============================
+[0m19:14:44.758266 [info ] [MainThread]: Running with dbt=1.10.15
+[0m19:14:44.758786 [debug] [MainThread]: running dbt with arguments {'profiles_dir': 'C:\\Users\\AKARSH\\.dbt', 'log_format': 'default', 'invocation_command': 'dbt run', 'write_json': 'True', 'printer_width': '80', 'warn_error': 'None', 'indirect_selection': 'eager', 'partial_parse': 'True', 'static_parser': 'True', 'send_anonymous_usage_stats': 'True', 'log_path': 'logs', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'fail_fast': 'False', 'version_check': 'True', 'use_experimental_parser': 'False', 'quiet': 'False', 'introspect': 'True', 'empty': 'False', 'log_cache_events': 'False', 'debug': 'False', 'no_print': 'None', 'use_colors': 'True', 'cache_selected_only': 'False', 'target_path': 'None'}
+[0m19:14:44.758786 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path C:\Users\AKARSH\Downloads\dbt_athen_iceberg\dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m19:14:44.761631 [debug] [MainThread]: Command `dbt run` failed at 19:14:44.761631 after 0.10 seconds
+[0m19:14:44.761631 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002251B439550>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022521E3A710>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022521E4D550>]}
+[0m19:14:44.761631 [debug] [MainThread]: Flushing usage events
+[0m19:14:45.704290 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m13:10:04.218401 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021CE59C1AD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021CE596D450>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021CE59C0CD0>]}
+
+
+============================== 13:10:04.225502 | 5dc0ac17-6c3b-4213-a723-1381ade06274 ==============================
+[0m13:10:04.225502 [info ] [MainThread]: Running with dbt=1.10.15
+[0m13:10:04.226502 [debug] [MainThread]: running dbt with arguments {'cache_selected_only': 'False', 'no_print': 'None', 'write_json': 'True', 'use_colors': 'True', 'log_format': 'default', 'warn_error': 'None', 'log_path': 'logs', 'partial_parse': 'True', 'indirect_selection': 'eager', 'send_anonymous_usage_stats': 'True', 'fail_fast': 'False', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'static_parser': 'True', 'use_experimental_parser': 'False', 'version_check': 'True', 'quiet': 'False', 'introspect': 'True', 'empty': 'False', 'log_cache_events': 'False', 'debug': 'False', 'profiles_dir': 'C:\\Users\\AKARSH\\.dbt', 'invocation_command': 'dbt run', 'printer_width': '80', 'target_path': 'None'}
+[0m13:10:04.227867 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path C:\Users\AKARSH\Downloads\dbt_athen_iceberg\dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m13:10:04.228874 [debug] [MainThread]: Command `dbt run` failed at 13:10:04.228874 after 0.11 seconds
+[0m13:10:04.230014 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021CDED0A990>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021CE596D4D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021CE596FD50>]}
+[0m13:10:04.230014 [debug] [MainThread]: Flushing usage events
+[0m13:10:05.222180 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m14:13:08.437187 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000205C26E3790>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000205C26E3B10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000205C26E1250>]}
+
+
+============================== 14:13:08.445346 | cc667401-4555-4fb1-8143-9b2b4dcfdd4b ==============================
+[0m14:13:08.445346 [info ] [MainThread]: Running with dbt=1.10.15
+[0m14:13:08.445346 [debug] [MainThread]: running dbt with arguments {'log_format': 'default', 'printer_width': '80', 'write_json': 'True', 'profiles_dir': 'C:\\Users\\AKARSH\\.dbt', 'invocation_command': 'dbt run', 'warn_error': 'None', 'static_parser': 'True', 'fail_fast': 'False', 'indirect_selection': 'eager', 'send_anonymous_usage_stats': 'True', 'log_path': 'logs', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'partial_parse': 'True', 'version_check': 'True', 'use_experimental_parser': 'False', 'introspect': 'True', 'quiet': 'False', 'empty': 'False', 'log_cache_events': 'False', 'debug': 'False', 'no_print': 'None', 'use_colors': 'True', 'cache_selected_only': 'False', 'target_path': 'None'}
+[0m14:13:08.445346 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path C:\Users\AKARSH\Downloads\dbt_athen_iceberg\dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m14:13:08.445346 [debug] [MainThread]: Command `dbt run` failed at 14:13:08.445346 after 0.12 seconds
+[0m14:13:08.445346 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000205BBA4A990>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000205C268D3D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000205C268FFD0>]}
+[0m14:13:08.445346 [debug] [MainThread]: Flushing usage events
+[0m14:13:09.473992 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m14:24:57.106315 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002504AF67390>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002504E5BA3D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002504E640E10>]}
+
+
+============================== 14:24:57.119866 | a3aa1a1e-8875-4eff-822d-73f55b9237e5 ==============================
+[0m14:24:57.119866 [info ] [MainThread]: Running with dbt=1.10.15
+[0m14:24:57.119866 [debug] [MainThread]: running dbt with arguments {'cache_selected_only': 'False', 'write_json': 'True', 'profiles_dir': 'C:\\Users\\AKARSH\\.dbt', 'log_format': 'default', 'use_colors': 'True', 'warn_error': 'None', 'log_path': 'logs', 'partial_parse': 'True', 'indirect_selection': 'eager', 'send_anonymous_usage_stats': 'True', 'fail_fast': 'False', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'static_parser': 'True', 'use_experimental_parser': 'False', 'version_check': 'True', 'introspect': 'True', 'quiet': 'False', 'empty': 'False', 'log_cache_events': 'False', 'debug': 'False', 'no_print': 'None', 'invocation_command': 'dbt run', 'printer_width': '80', 'target_path': 'None'}
+[0m14:24:57.122298 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path C:\Users\AKARSH\Downloads\dbt_athen_iceberg\dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m14:24:57.124303 [debug] [MainThread]: Command `dbt run` failed at 14:24:57.124303 after 0.11 seconds
+[0m14:24:57.124303 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002504E5CD390>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002504E5CFD90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002504E5CC090>]}
+[0m14:24:57.124303 [debug] [MainThread]: Flushing usage events
+[0m14:24:58.351537 [debug] [MainThread]: An error was encountered while trying to flush usage events

@@ -1,0 +1,8 @@
+version: 2
+
+sources:
+  - name: dbtathenadatabase          # logical source name (you choose)
+    database: AwsDataCatalog         # Athena catalog (from your profile)
+    schema: dbtathenadatabase        # Athena database name
+    tables:
+      - name: filterorder
